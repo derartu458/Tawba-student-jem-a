@@ -1,0 +1,6101 @@
+<!DOCTYPE html>
+<html lang="om" dir="ltr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Jem'aa Barattoota Waliigalaa - Masjida Tawbaa</title>
+
+<style>
+
+/* =========================
+   RESET
+========================= */
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    scroll-behavior:smooth;
+}
+
+body{
+    font-family:Arial, Helvetica, sans-serif;
+    background:#f5f8f7;
+    color:#222;
+    line-height:1.7;
+}
+
+a{
+    text-decoration:none;
+}
+
+button,
+input,
+select,
+textarea{
+    font-family:inherit;
+}
+
+.container{
+    width:90%;
+    max-width:1200px;
+    margin:auto;
+}
+
+.section{
+    padding:80px 0;
+}
+
+.section-title{
+    text-align:center;
+    margin-bottom:45px;
+}
+
+.section-title h2{
+    color:#075e54;
+    font-size:36px;
+    margin-bottom:10px;
+}
+
+.section-title p{
+    color:#777;
+}
+
+.btn{
+    display:inline-block;
+    background:#075e54;
+    color:white;
+    padding:13px 25px;
+    border:none;
+    border-radius:7px;
+    cursor:pointer;
+    font-weight:bold;
+    transition:.3s;
+}
+
+.btn:hover{
+    background:#043f39;
+    transform:translateY(-2px);
+}
+
+.btn-yellow{
+    background:#ffd54f;
+    color:#222;
+}
+
+.btn-yellow:hover{
+    background:#ffca28;
+}
+
+
+/* =========================
+   HEADER
+========================= */
+
+header{
+    background:#075e54;
+    color:white;
+    position:sticky;
+    top:0;
+    z-index:1000;
+    box-shadow:0 2px 10px rgba(0,0,0,.15);
+}
+
+.navbar{
+    min-height:75px;
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+}
+
+.logo{
+    font-size:20px;
+    font-weight:bold;
+}
+
+.logo span{
+    color:#ffd54f;
+}
+
+nav{
+    display:flex;
+    gap:15px;
+    align-items:center;
+}
+
+nav a{
+    color:white;
+    font-size:13px;
+    font-weight:bold;
+    transition:.3s;
+}
+
+nav a:hover{
+    color:#ffd54f;
+}
+
+.menu-btn{
+    display:none;
+    font-size:28px;
+    cursor:pointer;
+}
+
+.language select{
+    padding:7px 9px;
+    border:none;
+    border-radius:6px;
+    color:#075e54;
+    font-weight:bold;
+    cursor:pointer;
+}
+
+
+/* =========================
+   HOME
+========================= */
+
+#home{
+    min-height:90vh;
+    display:flex;
+    align-items:center;
+    text-align:center;
+    color:white;
+
+    background:
+    linear-gradient(
+        rgba(0,70,62,.86),
+        rgba(0,40,35,.92)
+    ),
+    url("https://images.unsplash.com/photo-1542816417-098367d7f2f9")
+    center/cover no-repeat;
+}
+
+.hero-content{
+    max-width:850px;
+    margin:auto;
+}
+
+.hero-content h1{
+    font-size:50px;
+    margin-bottom:20px;
+}
+
+.hero-content h1 span{
+    color:#ffd54f;
+}
+
+.hero-content p{
+    font-size:20px;
+    margin-bottom:30px;
+}
+
+.hero-buttons{
+    display:flex;
+    justify-content:center;
+    gap:15px;
+    flex-wrap:wrap;
+}
+
+
+/* =========================
+   ABOUT
+========================= */
+
+.about-content{
+    display:grid;
+    grid-template-columns:1fr 1fr;
+    gap:40px;
+    align-items:center;
+}
+
+.about-image img{
+    width:100%;
+    height:380px;
+    object-fit:cover;
+    border-radius:15px;
+}
+
+.about-text h3{
+    color:#075e54;
+    font-size:28px;
+    margin-bottom:15px;
+}
+
+.about-text p{
+    color:#555;
+    margin-bottom:15px;
+}
+
+
+/* =========================
+   HOGGANSA
+========================= */
+
+.leaders{
+    display:grid;
+    grid-template-columns:repeat(3,1fr);
+    gap:25px;
+}
+
+.leader-card{
+    background:white;
+    border-radius:12px;
+    overflow:hidden;
+    text-align:center;
+    box-shadow:0 5px 20px rgba(0,0,0,.08);
+}
+
+.leader-card img{
+    width:100%;
+    height:280px;
+    object-fit:cover;
+}
+
+.leader-info{
+    padding:20px;
+}
+
+.leader-info h3{
+    color:#075e54;
+}
+
+.leader-info p{
+    color:#777;
+}
+
+
+/* =========================
+   BARATTOOTA
+========================= */
+
+.student-stats{
+    display:grid;
+    grid-template-columns:repeat(3,1fr);
+    gap:25px;
+    margin-bottom:40px;
+}
+
+.stat-card{
+    background:#075e54;
+    color:white;
+    padding:30px;
+    text-align:center;
+    border-radius:12px;
+}
+
+.stat-card h3{
+    font-size:40px;
+    color:#ffd54f;
+}
+
+.student-table{
+    background:white;
+    padding:25px;
+    border-radius:12px;
+    overflow-x:auto;
+}
+
+table{
+    width:100%;
+    border-collapse:collapse;
+}
+
+th,td{
+    padding:14px;
+    text-align:left;
+    border-bottom:1px solid #ddd;
+}
+
+th{
+    background:#075e54;
+    color:white;
+}
+
+
+/* =========================
+   SAGAANTAA
+========================= */
+
+.program{
+    background:#eaf5f2;
+}
+
+.programs{
+    display:grid;
+    grid-template-columns:repeat(3,1fr);
+    gap:25px;
+}
+
+.program-card{
+    background:white;
+    padding:30px;
+    border-radius:12px;
+    border-top:5px solid #075e54;
+    box-shadow:0 5px 15px rgba(0,0,0,.07);
+}
+
+.program-card .icon{
+    font-size:40px;
+}
+
+.program-card h3{
+    color:#075e54;
+    margin:10px 0;
+}
+
+
+/* =========================
+   BEEKSISA
+========================= */
+
+.announcements{
+    display:grid;
+    gap:20px;
+}
+
+.announcement{
+    background:white;
+    padding:25px;
+    border-left:5px solid #075e54;
+    border-radius:8px;
+    box-shadow:0 4px 12px rgba(0,0,0,.06);
+}
+
+.announcement h3{
+    color:#075e54;
+}
+
+.date{
+    color:#999;
+    font-size:14px;
+}
+
+
+/* =========================
+   GALLERY
+========================= */
+
+.gallery{
+    display:grid;
+    grid-template-columns:repeat(3,1fr);
+    gap:15px;
+}
+
+.gallery-item{
+    height:250px;
+    overflow:hidden;
+    border-radius:10px;
+}
+
+.gallery-item img{
+    width:100%;
+    height:100%;
+    object-fit:cover;
+    transition:.4s;
+}
+
+.gallery-item:hover img{
+    transform:scale(1.1);
+}
+
+
+/* =========================
+   EVENTS
+========================= */
+
+.events{
+    display:grid;
+    grid-template-columns:repeat(3,1fr);
+    gap:25px;
+}
+
+.event-card{
+    background:white;
+    border-radius:12px;
+    overflow:hidden;
+    box-shadow:0 5px 18px rgba(0,0,0,.08);
+}
+
+.event-date{
+    background:#075e54;
+    color:white;
+    text-align:center;
+    padding:20px;
+}
+
+.event-date h3{
+    font-size:30px;
+    color:#ffd54f;
+}
+
+.event-content{
+    padding:22px;
+}
+
+.event-content h3{
+    color:#075e54;
+}
+
+
+/* =========================
+   CONTACT
+========================= */
+
+.contact-wrapper{
+    display:grid;
+    grid-template-columns:1fr 1fr;
+    gap:35px;
+}
+
+.contact-info,
+.contact-form{
+    background:white;
+    padding:30px;
+    border-radius:12px;
+    box-shadow:0 5px 18px rgba(0,0,0,.07);
+}
+
+.contact-info h3,
+.contact-form h3{
+    color:#075e54;
+    margin-bottom:20px;
+}
+
+.contact-item{
+    margin-bottom:20px;
+}
+
+.contact-item strong{
+    display:block;
+    color:#075e54;
+}
+
+
+/* =========================
+   FORM
+========================= */
+
+.registration{
+    background:#eaf5f2;
+}
+
+.form-box{
+    max-width:850px;
+    margin:auto;
+    background:white;
+    padding:35px;
+    border-radius:15px;
+    box-shadow:0 5px 20px rgba(0,0,0,.08);
+}
+
+.form-grid{
+    display:grid;
+    grid-template-columns:1fr 1fr;
+    gap:20px;
+}
+
+.form-group{
+    margin-bottom:18px;
+}
+
+.form-group.full{
+    grid-column:1/-1;
+}
+
+label{
+    display:block;
+    font-weight:bold;
+    margin-bottom:7px;
+}
+
+input,
+select,
+textarea{
+    width:100%;
+    padding:13px;
+    border:1px solid #ccc;
+    border-radius:7px;
+    outline:none;
+}
+
+input:focus,
+select:focus,
+textarea:focus{
+    border-color:#075e54;
+}
+
+textarea{
+    min-height:120px;
+    resize:vertical;
+}
+
+
+/* =========================
+   ADMIN
+========================= */
+
+.admin-section{
+    background:#f1f3f4;
+}
+
+.admin-box{
+    max-width:500px;
+    margin:auto;
+    background:white;
+    padding:35px;
+    border-radius:12px;
+    box-shadow:0 5px 20px rgba(0,0,0,.08);
+}
+
+.admin-dashboard{
+    display:none;
+    margin-top:30px;
+}
+
+.dashboard-cards{
+    display:grid;
+    grid-template-columns:repeat(3,1fr);
+    gap:20px;
+}
+
+.dashboard-card{
+    background:#075e54;
+    color:white;
+    padding:25px;
+    text-align:center;
+    border-radius:10px;
+}
+
+.dashboard-card h3{
+    font-size:35px;
+    color:#ffd54f;
+}
+
+
+/* =========================
+   MESSAGE
+========================= */
+
+.message{
+    display:none;
+    padding:12px;
+    background:#d1fae5;
+    color:#065f46;
+    border-radius:6px;
+    margin-top:15px;
+}
+
+
+/* =========================
+   FOOTER
+========================= */
+
+footer{
+    background:#043c36;
+    color:white;
+    padding:45px 0 20px;
+}
+
+.footer-content{
+    display:grid;
+    grid-template-columns:repeat(3,1fr);
+    gap:30px;
+    margin-bottom:30px;
+}
+
+.footer-content h3{
+    color:#ffd54f;
+    margin-bottom:15px;
+}
+
+.footer-content a{
+    display:block;
+    color:#ddd;
+    margin-bottom:8px;
+}
+
+.footer-bottom{
+    border-top:1px solid rgba(255,255,255,.2);
+    padding-top:20px;
+    text-align:center;
+}
+
+
+/* =========================
+   RTL
+========================= */
+
+html[dir="rtl"] body{
+    direction:rtl;
+}
+
+html[dir="rtl"] th,
+html[dir="rtl"] td{
+    text-align:right;
+}
+
+html[dir="rtl"] .announcement{
+    border-left:none;
+    border-right:5px solid #075e54;
+}
+
+
+/* =========================
+   MOBILE
+========================= */
+
+@media(max-width:1000px){
+
+    nav{
+        gap:9px;
+    }
+
+    nav a{
+        font-size:11px;
+    }
+
+    .hero-content h1{
+        font-size:42px;
+    }
+
+    .leaders,
+    .programs,
+    .events{
+        grid-template-columns:repeat(2,1fr);
+    }
+
+    .gallery{
+        grid-template-columns:repeat(2,1fr);
+    }
+}
+
+
+@media(max-width:750px){
+
+    .menu-btn{
+        display:block;
+    }
+
+    nav{
+        display:none;
+        position:absolute;
+        top:75px;
+        left:0;
+        width:100%;
+        background:#075e54;
+        padding:20px;
+        flex-direction:column;
+        text-align:center;
+    }
+
+    nav.active{
+        display:flex;
+    }
+
+    nav a{
+        font-size:15px;
+        padding:7px;
+    }
+
+    .language{
+        margin-top:10px;
+    }
+
+    .hero-content h1{
+        font-size:34px;
+    }
+
+    .hero-content p{
+        font-size:17px;
+    }
+
+    .about-content,
+    .contact-wrapper{
+        grid-template-columns:1fr;
+    }
+
+    .leaders,
+    .programs,
+    .events,
+    .student-stats,
+    .dashboard-cards{
+        grid-template-columns:1fr;
+    }
+
+    .gallery{
+        grid-template-columns:1fr;
+    }
+
+    .form-grid{
+        grid-template-columns:1fr;
+    }
+
+    .form-group.full{
+        grid-column:auto;
+    }
+
+    .footer-content{
+        grid-template-columns:1fr;
+    }
+}
+
+</style>
+</head>
+
+
+<body>
+
+
+<!-- =========================
+     HEADER
+========================= -->
+
+<header>
+
+<div class="container navbar">
+
+<div class="logo">
+    Masjida <span>Tawbaa</span>
+</div>
+
+<div class="menu-btn" onclick="toggleMenu()">☰</div>
+
+<nav id="navMenu">
+
+<a href="#home" data-i18n="home">HOME</a>
+<a href="#about" data-i18n="about">ABOUT</a>
+<a href="#hoggansa" data-i18n="leaders">HOGGANSA</a>
+<a href="#barattoota" data-i18n="students">BARATTOOTA</a>
+<a href="#sagantaa" data-i18n="programs">SAGAANTAA</a>
+<a href="#beeksisa" data-i18n="announcements">BEEKSISA</a>
+<a href="#gallery" data-i18n="gallery">GALLERY</a>
+<a href="#events" data-i18n="events">EVENTS</a>
+<a href="#contact" data-i18n="contact">CONTACT</a>
+<a href="#registration" data-i18n="registration">REGISTRATION</a>
+<a href="#admin" data-i18n="admin">ADMIN</a>
+
+<div class="language">
+
+<select id="languageSelect" onchange="changeLanguage(this.value)">
+
+<option value="om">🇪🇹 Oromoo</option>
+<option value="am">🇪🇹 አማርኛ</option>
+<option value="ar">🇸🇦 العربية</option>
+<option value="en">🇬🇧 English</option>
+<option value="tr">🇹🇷 Türkçe</option>
+
+</select>
+
+</div>
+
+</nav>
+
+</div>
+
+</header>
+
+
+
+<!-- =========================
+     HOME
+========================= -->
+
+<section id="home">
+
+<div class="container hero-content">
+
+<h1>
+
+<span data-i18n="welcome">
+Baga Nagaan Dhuftan
+</span>
+
+<br>
+
+<span data-i18n="organization">
+Jem'aa Barattoota Waliigalaa
+</span>
+
+</h1>
+
+<p data-i18n="heroText">
+
+Masjida Tawbaa keessatti barattoota walitti
+fiduun barnoota, tokkummaa, naamusa fi
+tajaajila hawaasaa cimsuuf waliin hojjenna.
+
+</p>
+
+<div class="hero-buttons">
+
+<a href="#about"
+class="btn btn-yellow"
+data-i18n="learnMore">
+Waa'ee Keenya
+</a>
+
+<a href="#registration"
+class="btn"
+data-i18n="register">
+Galmaa'i
+</a>
+
+</div>
+
+</div>
+
+</section>
+
+
+
+<!-- =========================
+     ABOUT
+========================= -->
+
+<section class="section" id="about">
+
+<div class="container">
+
+<div class="section-title">
+
+<h2 data-i18n="aboutTitle">
+ABOUT KEENYA
+</h2>
+
+<p data-i18n="aboutSubtitle">
+Waa'ee Jem'aa Barattoota Waliigalaa
+</p>
+
+</div>
+
+
+<div class="about-content">
+
+<div class="about-image">
+
+<img
+src="https://images.unsplash.com/photo-1542816417-098367d7f2f9"
+alt="Masjida Tawbaa">
+
+</div>
+
+
+<div class="about-text">
+
+<h3 data-i18n="aboutHeading">
+Jem'aa Barattoota Waliigalaa
+</h3>
+
+<p data-i18n="aboutText1">
+
+Jem'aa Barattoota Waliigalaa Masjida Tawbaa
+jechuun barattoota walitti fiduun barnoota,
+naamusa, tokkummaa fi hojii hawaasummaa
+cimsuuf kan hundaa'e dha.
+
+</p>
+
+<p data-i18n="aboutText2">
+
+Kaayyoon keenya barattoota keessatti
+beekumsa, obbolummaa, itti gaafatamummaa
+fi tajaajila hawaasaa guddisuudha.
+
+</p>
+
+<p data-i18n="aboutText3">
+
+Hawaasa keessatti dhaloota beekumsa,
+naamusa fi hojii gaarii qabu horachuuf
+tattaaffii goona.
+
+</p>
+
+</div>
+
+</div>
+
+</div>
+
+</section>
+
+
+
+<!-- =========================
+     HOGGANSA
+========================= -->
+
+<section class="section" id="hoggansa">
+
+<div class="container">
+
+<div class="section-title">
+
+<h2 data-i18n="leadersTitle">
+HOGGANSA
+</h2>
+
+<p data-i18n="leadersSubtitle">
+Hoggantoota Jem'aa Keenya
+</p>
+
+</div>
+
+
+<div class="leaders">
+
+
+<div class="leader-card">
+
+<img
+src="https://images.unsplash.com/photo-1560250097-0b93528c311a"
+alt="Leader">
+
+<div class="leader-info">
+
+<h3>Ahmed Mohammed</h3>
+
+<p data-i18n="chairman">
+Chairman / Hogganaa
+</p>
+
+</div>
+
+</div>
+
+
+
+<div class="leader-card">
+
+<img
+src="https://images.unsplash.com/photo-1573496359142-b8d87734a5a2"
+alt="Leader">
+
+<div class="leader-info">
+
+<h3>Fatima Ali</h3>
+
+<p data-i18n="viceChairman">
+Itti Aanaa Hogganaa
+</p>
+
+</div>
+
+</div>
+
+
+
+<div class="leader-card">
+
+<img
+src="https://images.unsplash.com/photo-1519085360753-af0119f7cbe7"
+alt="Leader">
+
+<div class="leader-info">
+
+<h3>Abdullahi Hassan</h3>
+
+<p data-i18n="secretary">
+Secretary / Barreessaa
+</p>
+
+</div>
+
+</div>
+
+</div>
+
+</div>
+
+</section>
+
+
+
+<!-- =========================
+     BARATTOOTA
+========================= -->
+
+<section class="section" id="barattoota">
+
+<div class="container">
+
+<div class="section-title">
+
+<h2 data-i18n="studentsTitle">
+BARATTOOTA
+</h2>
+
+<p data-i18n="studentsSubtitle">
+Odeeffannoo Barattoota Jem'aa
+</p>
+
+</div>
+
+
+<div class="student-stats">
+
+<div class="stat-card">
+
+<h3>250+</h3>
+
+<p data-i18n="studentsCount">
+Barattoota
+</p>
+
+</div>
+
+
+<div class="stat-card">
+
+<h3>15+</h3>
+
+<p data-i18n="programCount">
+Sagantaa
+</p>
+
+</div>
+
+
+<div class="stat-card">
+
+<h3>10+</h3>
+
+<p data-i18n="leaderCount">
+Hoggantoota
+</p>
+
+</div>
+
+</div>
+
+
+<div class="student-table">
+
+<table>
+
+<thead>
+
+<tr>
+
+<th>#</th>
+
+<th data-i18n="name">
+Maqaa
+</th>
+
+<th data-i18n="education">
+Sadarkaa
+</th>
+
+<th data-i18n="group">
+Garee
+</th>
+
+</tr>
+
+</thead>
+
+<tbody>
+
+<tr>
+<td>1</td>
+<td>Abdalla Umar</td>
+<td>University</td>
+<td>Garee A</td>
+</tr>
+
+<tr>
+<td>2</td>
+<td>Mohammed Ali</td>
+<td>College</td>
+<td>Garee B</td>
+</tr>
+
+<tr>
+<td>3</td>
+<td>Hawa Ahmed</td>
+<td>University</td>
+<td>Garee A</td>
+</tr>
+
+<tr>
+<td>4</td>
+<td>Fatima Hassan</td>
+<td>High School</td>
+<td>Garee C</td>
+</tr>
+
+</tbody>
+
+</table>
+
+</div>
+
+</div>
+
+</section>
+
+
+
+<!-- =========================
+     SAGAANTAA
+========================= -->
+
+<section class="section program" id="sagantaa">
+
+<div class="container">
+
+<div class="section-title">
+
+<h2 data-i18n="programsTitle">
+SAGAANTAA
+</h2>
+
+<p data-i18n="programsSubtitle">
+Sagantaalee Jem'aa
+</p>
+
+</div>
+
+
+<div class="programs">
+
+
+<div class="program-card">
+
+<div class="icon">📖</div>
+
+<h3 data-i18n="quran">
+Barnoota Qur'aanaa
+</h3>
+
+<p data-i18n="quranText">
+Qur'aana Qulqulluu dubbisuu,
+hifzii fi hubannoo isaa cimsuu.
+</p>
+
+</div>
+
+
+<div class="program-card">
+
+<div class="icon">🕌</div>
+
+<h3 data-i18n="islamic">
+Barnoota Islaamaa
+</h3>
+
+<p data-i18n="islamicText">
+Barnoota Aqiidaa, Fiqhii,
+Seenaa fi Akhlaaqaa.
+</p>
+
+</div>
+
+
+<div class="program-card">
+
+<div class="icon">🤝</div>
+
+<h3 data-i18n="community">
+Hojii Hawaasummaa
+</h3>
+
+<p data-i18n="communityText">
+Hawaasa keessatti hojii
+tajaajilaa fi gargaarsaa.
+</p>
+
+</div>
+
+
+<div class="program-card">
+
+<div class="icon">🎓</div>
+
+<h3 data-i18n="seminar">
+Seminaara
+</h3>
+
+<p data-i18n="seminarText">
+Barattootaaf leenjii fi
+seminaara adda addaa.
+</p>
+
+</div>
+
+
+<div class="program-card">
+
+<div class="icon">💡</div>
+
+<h3 data-i18n="discussion">
+Marii
+</h3>
+
+<p data-i18n="discussionText">
+Dhimmoota barattootaa fi
+hawaasaa irratti marii.
+</p>
+
+</div>
+
+
+<div class="program-card">
+
+<div class="icon">❤️</div>
+
+<h3 data-i18n="brotherhood">
+Obbolummaa
+</h3>
+
+<p data-i18n="brotherhoodText">
+Jaalalaa fi obbolummaa
+barattoota gidduutti cimsuu.
+</p>
+
+</div>
+
+</div>
+
+</div>
+
+</section>
+
+
+
+<!-- =========================
+     BEEKSISA
+========================= -->
+
+<section class="section" id="beeksisa">
+
+<div class="container">
+
+<div class="section-title">
+
+<h2 data-i18n="announcementsTitle">
+BEEKSISA
+</h2>
+
+<p data-i18n="announcementsSubtitle">
+Beeksisa Haaraa
+</p>
+
+</div>
+
+
+<div class="announcements">
+
+
+<div class="announcement">
+
+<div class="date">
+August 14, 2026
+</div>
+
+<h3 data-i18n="announcement1">
+Beeksisa Walga'ii Torbanii
+</h3>
+
+<p data-i18n="announcement1Text">
+
+Walga'iin Jem'aa torban kanaa
+Masjida Tawbaa keessatti ni gaggeeffama.
+Hirmaannaan keessan barbaachisaa dha.
+
+</p>
+
+</div>
+
+
+<div class="announcement">
+
+<div class="date">
+August 10, 2026
+</div>
+
+<h3 data-i18n="announcement2">
+Galmee Barattootaa
+</h3>
+
+<p data-i18n="announcement2Text">
+
+Barattoonni haaraan website kana
+irraa galmaa'uu ni dandeessu.
+
+</p>
+
+</div>
+
+
+<div class="announcement">
+
+<div class="date">
+August 05, 2026
+</div>
+
+<h3 data-i18n="announcement3">
+Hojii Hawaasummaa
+</h3>
+
+<p data-i18n="announcement3Text">
+
+Hojii tajaajila hawaasaa dhufuuf jiru
+irratti barattoonni hundi akka hirmaattan
+isin beeksifna.
+
+</p>
+
+</div>
+
+</div>
+
+</div>
+
+</section>
+
+
+
+<!-- =========================
+     GALLERY
+========================= -->
+
+<section class="section" id="gallery">
+
+<div class="container">
+
+<div class="section-title">
+
+<h2 data-i18n="galleryTitle">
+SUURAA / GALLERY
+</h2>
+
+<p data-i18n="gallerySubtitle">
+Suuraalee Hojiiwwan Keenya
+</p>
+
+</div>
+
+
+<div class="gallery">
+
+<div class="gallery-item">
+<img
+src="https://images.unsplash.com/photo-1519817650390-64a93db511aa"
+alt="Gallery">
+</div>
+
+<div class="gallery-item">
+<img
+src="https://images.unsplash.com/photo-1591604129939-f1efa4d9f7fa"
+alt="Gallery">
+</div>
+
+<div class="gallery-item">
+<img
+src="https://images.unsplash.com/photo-1542816417-098367d7f2f9"
+alt="Gallery">
+</div>
+
+<div class="gallery-item">
+<img
+src="https://images.unsplash.com/photo-1564769625905-50e93615e769"
+alt="Gallery">
+</div>
+
+<div class="gallery-item">
+<img
+src="https://images.unsplash.com/photo-1609599006353-e629aaabfeae"
+alt="Gallery">
+</div>
+
+<div class="gallery-item">
+<img
+src="https://images.unsplash.com/photo-1585036156171-384164a8c675"
+alt="Gallery">
+</div>
+
+</div>
+
+</div>
+
+</section>
+
+
+
+<!-- =========================
+     EVENTS
+========================= -->
+
+<section class="section" id="events">
+
+<div class="container">
+
+<div class="section-title">
+
+<h2 data-i18n="eventsTitle">
+EVENTS
+</h2>
+
+<p data-i18n="eventsSubtitle">
+Sagantaalee fi Events Dhufan
+</p>
+
+</div>
+
+
+<div class="events">
+
+
+<div class="event-card">
+
+<div class="event-date">
+
+<p>August</p>
+
+<h3>20</h3>
+
+<p>2026</p>
+
+</div>
+
+<div class="event-content">
+
+<h3 data-i18n="event1">
+Walga'ii Barattootaa
+</h3>
+
+<p data-i18n="event1Text">
+Walga'ii waliigalaa barattootaa
+Masjida Tawbaa keessatti.
+</p>
+
+</div>
+
+</div>
+
+
+<div class="event-card">
+
+<div class="event-date">
+
+<p>August</p>
+
+<h3>25</h3>
+
+<p>2026</p>
+
+</div>
+
+<div class="event-content">
+
+<h3 data-i18n="event2">
+Seminaara Barnootaa
+</h3>
+
+<p data-i18n="event2Text">
+Seminaara barattootaaf qophaa'e.
+</p>
+
+</div>
+
+</div>
+
+
+<div class="event-card">
+
+<div class="event-date">
+
+<p>September</p>
+
+<h3>05</h3>
+
+<p>2026</p>
+
+</div>
+
+<div class="event-content">
+
+<h3 data-i18n="event3">
+Hojii Hawaasummaa
+</h3>
+
+<p data-i18n="event3Text">
+Hojii tajaajila hawaasaa waliin ni gaggeessina.
+</p>
+
+</div>
+
+</div>
+
+</div>
+
+</div>
+
+</section>
+
+
+
+<!-- =========================
+     CONTACT
+========================= -->
+
+<section class="section" id="contact">
+
+<div class="container">
+
+<div class="section-title">
+
+<h2 data-i18n="contactTitle">
+NU QUNNAMI
+</h2>
+
+<p data-i18n="contactSubtitle">
+Nu qunnami
+</p>
+
+</div>
+
+
+<div class="contact-wrapper">
+
+
+<div class="contact-info">
+
+<h3 data-i18n="contactInfo">
+Odeeffannoo Qunnamtii
+</h3>
+
+
+<div class="contact-item">
+
+<strong data-i18n="address">
+📍 Teessoo
+</strong>
+
+<p>
+Masjida Tawbaa
+</p>
+
+</div>
+
+
+<div class="contact-item">
+
+<strong data-i18n="phone">
+📞 Bilbila
+</strong>
+
+<p>
++251 9XX XXX XXX
+</p>
+
+</div>
+
+
+<div class="contact-item">
+
+<strong>Email</strong>
+
+<p>
+info@tawbaa.com
+</p>
+
+</div>
+
+
+<div class="contact-item">
+
+<strong data-i18n="workingHours">
+🕐 Yeroo Hojii
+</strong>
+
+<p data-i18n="hours">
+Wiixata - Jimaata
+</p>
+
+</div>
+
+</div>
+
+
+
+<div class="contact-form">
+
+<h3 data-i18n="sendMessage">
+Ergaa Nuuf Ergi
+</h3>
+
+<form onsubmit="sendMessage(event)">
+
+<div class="form-group">
+
+<label data-i18n="nameLabel">
+Maqaa
+</label>
+
+<input
+type="text"
+placeholder="Maqaa kee"
+required>
+
+</div>
+
+
+<div class="form-group">
+
+<label>Email</label>
+
+<input
+type="email"
+placeholder="example@gmail.com"
+required>
+
+</div>
+
+
+<div class="form-group">
+
+<label data-i18n="messageLabel">
+Ergaa
+</label>
+
+<textarea
+placeholder="Ergaa kee barreessi..."
+required></textarea>
+
+</div>
+
+
+<button
+class="btn"
+type="submit"
+data-i18n="send">
+Ergi
+</button>
+
+</form>
+
+
+<div
+class="message"
+id="contactMessage"
+data-i18n="messageSent">
+Ergaan kee milkaa'inaan ergameera!
+</div>
+
+</div>
+
+</div>
+
+</div>
+
+</section>
+
+
+
+<!-- =========================
+     REGISTRATION
+========================= -->
+
+<section class="section registration" id="registration">
+
+<div class="container">
+
+<div class="section-title">
+
+<h2 data-i18n="registrationTitle">
+GALMEE BARATTOOTAA
+</h2>
+
+<p data-i18n="registrationSubtitle">
+As keessatti galmaa'i
+</p>
+
+</div>
+
+
+<div class="form-box">
+
+<form onsubmit="registerStudent(event)">
+
+<div class="form-grid">
+
+
+<div class="form-group">
+
+<label data-i18n="fullName">
+Maqaa Guutuu *
+</label>
+
+<input
+type="text"
+id="studentName"
+required>
+
+</div>
+
+
+<div class="form-group">
+
+<label data-i18n="phoneLabel">
+Lakkoofsa Bilbila *
+</label>
+
+<input
+type="tel"
+id="studentPhone"
+placeholder="+251..."
+required>
+
+</div>
+
+
+<div class="form-group">
+
+<label>Email</label>
+
+<input
+type="email"
+id="studentEmail"
+placeholder="example@gmail.com">
+
+</div>
+
+
+<div class="form-group">
+
+<label data-i18n="genderLabel">
+Saala *
+</label>
+
+<select id="gender" required>
+
+<option value="" data-i18n="choose">
+Filadhu
+</option>
+
+<option value="male" data-i18n="male">
+Dhiira
+</option>
+
+<option value="female" data-i18n="female">
+Dubara
+</option>
+
+</select>
+
+</div>
+
+
+<div class="form-group">
+
+<label data-i18n="ageLabel">
+Umurii *
+</label>
+
+<input
+type="number"
+id="age"
+min="10"
+max="100"
+required>
+
+</div>
+
+
+<div class="form-group">
+
+<label data-i18n="educationLabel">
+Sadarkaa Barnootaa *
+</label>
+
+<select id="education" required>
+
+<option value="" data-i18n="choose">
+Filadhu
+</option>
+
+<option>High School</option>
+
+<option>College</option>
+
+<option>University</option>
+
+<option>Barsiisaa</option>
+
+<option data-i18n="other">
+Kan biraa
+</option>
+
+</select>
+
+</div>
+
+
+<div class="form-group full">
+
+<label data-i18n="addressLabel">
+Bakka Jireenyaa
+</label>
+
+<input
+type="text"
+id="address">
+
+</div>
+
+
+<div class="form-group full">
+
+<label data-i18n="expectationLabel">
+Maal irraa nu eegda?
+</label>
+
+<textarea id="expectation"></textarea>
+
+</div>
+
+
+<div class="form-group full">
+
+<button
+type="submit"
+class="btn"
+data-i18n="submitRegistration">
+
+Galmee Ergi
+
+</button>
+
+</div>
+
+</div>
+
+</form>
+
+
+<div
+class="message"
+id="registrationMessage">
+</div>
+
+</div>
+
+</div>
+
+</section>
+
+
+
+<!-- =========================
+     ADMIN
+========================= -->
+
+<section class="section admin-section" id="admin">
+
+<div class="container">
+
+<div class="section-title">
+
+<h2 data-i18n="adminTitle">
+ADMIN PAGE
+</h2>
+
+<p data-i18n="adminSubtitle">
+Admin Login
+</p>
+
+</div>
+
+
+<div class="admin-box">
+
+<form onsubmit="adminLogin(event)">
+
+<div class="form-group">
+
+<label>
+Username
+</label>
+
+<input
+type="text"
+id="adminUsername"
+required>
+
+</div>
+
+
+<div class="form-group">
+
+<label>
+Password
+</label>
+
+<input
+type="password"
+id="adminPassword"
+required>
+
+</div>
+
+
+<button
+type="submit"
+class="btn"
+data-i18n="login">
+Login
+</button>
+
+</form>
+
+
+<div
+class="message"
+id="adminMessage">
+</div>
+
+
+<div
+class="admin-dashboard"
+id="adminDashboard">
+
+<h3 data-i18n="adminWelcome">
+🎉 Baga Nagaan Dhuftan Admin!
+</h3>
+
+<br>
+
+<div class="dashboard-cards">
+
+<div class="dashboard-card">
+
+<h3>250+</h3>
+
+<p data-i18n="studentsCount">
+Barattoota
+</p>
+
+</div>
+
+
+<div class="dashboard-card">
+
+<h3>15+</h3>
+
+<p data-i18n="programCount">
+Sagantaa
+</p>
+
+</div>
+
+
+<div class="dashboard-card">
+
+<h3>8</h3>
+
+<p data-i18n="announcementCount">
+Beeksisa
+</p>
+
+</div>
+
+</div>
+
+<br>
+
+<button
+class="btn"
+onclick="adminLogout()"
+data-i18n="logout">
+Logout
+</button>
+
+</div>
+
+</div>
+
+</div>
+
+</section>
+
+
+
+<!-- =========================
+     FOOTER
+========================= -->
+
+<footer>
+
+<div class="container">
+
+<div class="footer-content">
+
+
+<div>
+
+<h3>
+Jem'aa Barattoota
+</h3>
+
+<p data-i18n="footerText">
+Jem'aa Barattoota Waliigalaa
+Masjida Tawbaa.
+</p>
+
+</div>
+
+
+<div>
+
+<h3 data-i18n="quickLinks">
+Quick Links
+</h3>
+
+<a href="#home" data-i18n="home">
+Home
+</a>
+
+<a href="#about" data-i18n="about">
+About
+</a>
+
+<a href="#hoggansa" data-i18n="leaders">
+Hoggansa
+</a>
+
+<a href="#registration" data-i18n="registration">
+Registration
+</a>
+
+</div>
+
+
+<div>
+
+<h3 data-i18n="contact">
+Contact
+</h3>
+
+<p>
+📍 Masjida Tawbaa
+</p>
+
+<p>
+📞 +251 9XX XXX XXX
+</p>
+
+<p>
+📧 info@tawbaa.com
+</p>
+
+</div>
+
+</div>
+
+
+<div class="footer-bottom">
+
+<p data-i18n="copyright">
+© 2026 Jem'aa Barattoota Waliigalaa Masjida Tawbaa. All Rights Reserved.
+</p>
+
+</div>
+
+</div>
+
+</footer>
+
+
+
+<script>
+
+/* =====================================================
+   TRANSLATIONS
+===================================================== */
+
+const translations = {
+
+om:{
+
+home:"HOME",
+about:"ABOUT",
+leaders:"HOGGANSA",
+students:"BARATTOOTA",
+programs:"SAGAANTAA",
+announcements:"BEEKSISA",
+gallery:"GALLERY",
+events:"EVENTS",
+contact:"CONTACT",
+registration:"REGISTRATION",
+admin:"ADMIN",
+
+welcome:"Baga Nagaan Dhuftan",
+
+organization:
+"Jem'aa Barattoota Waliigalaa Masjida Tawbaa",
+
+heroText:
+"Masjida Tawbaa keessatti barattoota walitti fiduun barnoota, tokkummaa, naamusa fi tajaajila hawaasaa cimsuuf waliin hojjenna.",
+
+learnMore:"Waa'ee Keenya",
+register:"Galmaa'i",
+
+aboutTitle:"WAA'EE KEENYA",
+aboutSubtitle:"Waa'ee Jem'aa Barattoota Waliigalaa",
+
+aboutHeading:
+"Jem'aa Barattoota Waliigalaa",
+
+aboutText1:
+"Jem'aa Barattoota Waliigalaa Masjida Tawbaa jechuun barattoota walitti fiduun barnoota, naamusa, tokkummaa fi hojii hawaasummaa cimsuuf kan hundaa'e dha.",
+
+aboutText2:
+"Kaayyoon keenya barattoota keessatti beekumsa, obbolummaa, itti gaafatamummaa fi tajaajila hawaasaa guddisuudha.",
+
+aboutText3:
+"Hawaasa keessatti dhaloota beekumsa, naamusa fi hojii gaarii qabu horachuuf tattaaffii goona.",
+
+leadersTitle:"HOGGANSA",
+leadersSubtitle:"Hoggantoota Jem'aa Keenya",
+
+chairman:"Chairman / Hogganaa",
+viceChairman:"Itti Aanaa Hogganaa",
+secretary:"Secretary / Barreessaa",
+
+studentsTitle:"BARATTOOTA",
+studentsSubtitle:"Odeeffannoo Barattoota Jem'aa",
+studentsCount:"Barattoota",
+programCount:"Sagantaa",
+leaderCount:"Hoggantoota",
+
+name:"Maqaa",
+education:"Sadarkaa",
+group:"Garee",
+
+programsTitle:"SAGAANTAA",
+programsSubtitle:"Sagantaalee Jem'aa",
+
+quran:"Barnoota Qur'aanaa",
+quranText:"Qur'aana Qulqulluu dubbisuu, hifzii fi hubannoo isaa cimsuu.",
+
+islamic:"Barnoota Islaamaa",
+islamicText:"Barnoota Aqiidaa, Fiqhii, Seenaa fi Akhlaaqaa.",
+
+community:"Hojii Hawaasummaa",
+communityText:"Hawaasa keessatti hojii tajaajilaa fi gargaarsaa.",
+
+seminar:"Seminaara",
+seminarText:"Barattootaaf leenjii fi seminaara adda addaa.",
+
+discussion:"Marii",
+discussionText:"Dhimmoota barattootaa fi hawaasaa irratti marii.",
+
+brotherhood:"Obbolummaa",
+brotherhoodText:"Jaalalaa fi obbolummaa barattoota gidduutti cimsuu.",
+
+announcementsTitle:"BEEKSISA",
+announcementsSubtitle:"Beeksisa Haaraa",
+
+announcement1:"Beeksisa Walga'ii Torbanii",
+announcement1Text:"Walga'iin Jem'aa torban kanaa Masjida Tawbaa keessatti ni gaggeeffama. Hirmaannaan keessan barbaachisaa dha.",
+
+announcement2:"Galmee Barattootaa",
+announcement2Text:"Barattoonni haaraan website kana irraa galmaa'uu ni dandeessu.",
+
+announcement3:"Hojii Hawaasummaa",
+announcement3Text:"Hojii tajaajila hawaasaa dhufuuf jiru irratti barattoonni hundi akka hirmaattan isin beeksifna.",
+
+galleryTitle:"SUURAA / GALLERY",
+gallerySubtitle:"Suuraalee Hojiiwwan Keenya",
+
+eventsTitle:"EVENTS",
+eventsSubtitle:"Sagantaalee fi Events Dhufan",
+
+event1:"Walga'ii Barattootaa",
+event1Text:"Walga'ii waliigalaa barattootaa Masjida Tawbaa keessatti.",
+
+event2:"Seminaara Barnootaa",
+event2Text:"Seminaara barattootaaf qophaa'e.",
+
+event3:"Hojii Hawaasummaa",
+event3Text:"Hojii tajaajila hawaasaa waliin ni gaggeessina.",
+
+contactTitle:"NU QUNNAMI",
+contactSubtitle:"Nu qunnami",
+contactInfo:"Odeeffannoo Qunnamtii",
+address:"📍 Teessoo",
+phone:"📞 Bilbila",
+workingHours:"🕐 Yeroo Hojii",
+hours:"Wiixata - Jimaata",
+sendMessage:"Ergaa Nuuf Ergi",
+messageLabel:"Ergaa",
+send:"Ergi",
+messageSent:"Ergaan kee milkaa'inaan ergameera!",
+
+registrationTitle:"GALMEE BARATTOOTAA",
+registrationSubtitle:"As keessatti galmaa'i",
+fullName:"Maqaa Guutuu *",
+phoneLabel:"Lakkoofsa Bilbila *",
+genderLabel:"Saala *",
+choose:"Filadhu",
+male:"Dhiira",
+female:"Dubara",
+ageLabel:"Umurii *",
+educationLabel:"Sadarkaa Barnootaa *",
+other:"Kan biraa",
+addressLabel:"Bakka Jireenyaa",
+expectationLabel:"Maal irraa nu eegda?",
+submitRegistration:"Galmee Ergi",
+
+adminTitle:"ADMIN PAGE",
+adminSubtitle:"Admin Login",
+login:"Login",
+adminWelcome:"🎉 Baga Nagaan Dhuftan Admin!",
+announcementCount:"Beeksisa",
+logout:"Logout",
+
+footerText:"Jem'aa Barattoota Waliigalaa Masjida Tawbaa.",
+quickLinks:"Quick Links",
+copyright:"© 2026 Jem'aa Barattoota Waliigalaa Masjida Tawbaa. All Rights Reserved."
+
+},
+
+
+am:{
+
+home:"መነሻ",
+about:"ስለ እኛ",
+leaders:"አመራር",
+students:"ተማሪዎች",
+programs:"መርሃ ግብሮች",
+announcements:"ማስታወቂያ",
+gallery:"ፎቶዎች",
+events:"ዝግጅቶች",
+contact:"ያግኙን",
+registration:"ምዝገባ",
+admin:"አስተዳዳሪ",
+
+welcome:"እንኳን ደህና መጡ",
+
+organization:
+"የመስጂደ ተውባ አጠቃላይ የተማሪዎች ማህበር",
+
+heroText:
+"በመስጂደ ተውባ ተማሪዎችን በማሰባሰብ ትምህርትን፣ አንድነትን፣ ሥነ ምግባርን እና ማህበራዊ አገልግሎትን ለማጠናከር አብረን እንሰራለን።",
+
+learnMore:"ስለ እኛ",
+register:"ይመዝገቡ",
+
+aboutTitle:"ስለ እኛ",
+aboutSubtitle:"ስለ ተማሪዎች ማህበር",
+
+aboutHeading:"የአጠቃላይ ተማሪዎች ማህበር",
+
+aboutText1:"የመስጂደ ተውባ አጠቃላይ የተማሪዎች ማህበር ተማሪዎችን በማሰባሰብ ትምህርትን፣ ሥነ ምግባርን፣ አንድነትን እና ማህበራዊ ስራን ለማጠናከር የተቋቋመ ነው።",
+
+aboutText2:"ዓላማችን በተማሪዎች ውስጥ እውቀትን፣ ወንድማማችነትን፣ ኃላፊነትን እና ማህበራዊ አገልግሎትን ማሳደግ ነው።",
+
+aboutText3:"እውቀትና መልካም ሥነ ምግባር ያለውን ትውልድ ለማፍራት እንሰራለን።",
+
+leadersTitle:"አመራር",
+leadersSubtitle:"የማህበሩ አመራሮች",
+chairman:"ሊቀመንበር",
+viceChairman:"ምክትል ሊቀመንበር",
+secretary:"ጸሐፊ",
+
+studentsTitle:"ተማሪዎች",
+studentsSubtitle:"የተማሪዎች መረጃ",
+studentsCount:"ተማሪዎች",
+programCount:"መርሃ ግብሮች",
+leaderCount:"አመራሮች",
+name:"ስም",
+education:"የትምህርት ደረጃ",
+group:"ቡድን",
+
+programsTitle:"መርሃ ግብሮች",
+programsSubtitle:"የማህበሩ መርሃ ግብሮች",
+quran:"የቁርአን ትምህርት",
+quranText:"ቁርአንን ማንበብ፣ ማስታወስ እና መረዳት።",
+islamic:"የእስልምና ትምህርት",
+islamicText:"አቂዳ፣ ፊቅህ፣ ታሪክ እና ስነምግባር።",
+community:"ማህበራዊ ስራ",
+communityText:"ለማህበረሰቡ አገልግሎት እና እርዳታ።",
+seminar:"ሴሚናር",
+seminarText:"ለተማሪዎች የተለያዩ ስልጠናዎች።",
+discussion:"ውይይት",
+discussionText:"በተማሪዎችና በማህበረሰቡ ጉዳዮች ላይ ውይይት።",
+brotherhood:"ወንድማማችነት",
+brotherhoodText:"በተማሪዎች መካከል ፍቅርና አንድነትን ማጠናከር።",
+
+announcementsTitle:"ማስታወቂያ",
+announcementsSubtitle:"አዲስ ማስታወቂያዎች",
+announcement1:"የሳምንታዊ ስብሰባ ማስታወቂያ",
+announcement1Text:"የማህበሩ ሳምንታዊ ስብሰባ በመስጂደ ተውባ ይካሄዳል።",
+announcement2:"የተማሪዎች ምዝገባ",
+announcement2Text:"አዲስ ተማሪዎች በዚህ ድረ-ገጽ መመዝገብ ይችላሉ።",
+announcement3:"ማህበራዊ ስራ",
+announcement3Text:"በሚመጣው የማህበራዊ ስራ ላይ ሁሉም ተማሪዎች እንዲሳተፉ እናሳውቃለን።",
+
+galleryTitle:"ፎቶ ጋለሪ",
+gallerySubtitle:"የስራዎቻችን ፎቶዎች",
+
+eventsTitle:"ዝግጅቶች",
+eventsSubtitle:"መጪ ዝግጅቶች",
+event1:"የተማሪዎች ስብሰባ",
+event1Text:"አጠቃላይ የተማሪዎች ስብሰባ።",
+event2:"የትምህርት ሴሚናር",
+event2Text:"ለተማሪዎች የተዘጋጀ ሴሚናር።",
+event3:"ማህበራዊ ስራ",
+event3Text:"የማህበራዊ አገልግሎት ስራ።",
+
+contactTitle:"ያግኙን",
+contactSubtitle:"እኛን ያግኙ",
+contactInfo:"የመገናኛ መረጃ",
+address:"📍 አድራሻ",
+phone:"📞 ስልክ",
+workingHours:"🕐 የስራ ሰዓት",
+hours:"ሰኞ - ዓርብ",
+sendMessage:"መልዕክት ይላኩ",
+messageLabel:"መልዕክት",
+send:"ላክ",
+messageSent:"መልዕክትዎ በተሳካ ሁኔታ ተልኳል!",
+
+registrationTitle:"የተማሪዎች ምዝገባ",
+registrationSubtitle:"እዚህ ይመዝገቡ",
+fullName:"ሙሉ ስም *",
+phoneLabel:"ስልክ ቁጥር *",
+genderLabel:"ጾታ *",
+choose:"ይምረጡ",
+male:"ወንድ",
+female:"ሴት",
+ageLabel:"ዕድሜ *",
+educationLabel:"የትምህርት ደረጃ *",
+other:"ሌላ",
+addressLabel:"የመኖሪያ ቦታ",
+expectationLabel:"ከእኛ ምን ይጠብቃሉ?",
+submitRegistration:"ምዝገባ ላክ",
+
+adminTitle:"የአስተዳዳሪ ገጽ",
+adminSubtitle:"የአስተዳዳሪ መግቢያ",
+login:"ግባ",
+adminWelcome:"🎉 እንኳን ደህና መጡ!",
+announcementCount:"ማስታወቂያ",
+logout:"ውጣ",
+
+footerText:"የመስጂደ ተውባ አጠቃላይ የተማሪዎች ማህበር።",
+quickLinks:"ፈጣን አገናኞች",
+copyright:"© 2026 የመስጂደ ተውባ አጠቃላይ የተማሪዎች ማህበር።"
+
+},
+
+
+ar:{
+
+home:"الرئيسية",
+about:"من نحن",
+leaders:"الإدارة",
+students:"الطلاب",
+programs:"البرامج",
+announcements:"الإعلانات",
+gallery:"معرض الصور",
+events:"الفعاليات",
+contact:"اتصل بنا",
+registration:"التسجيل",
+admin:"الإدارة",
+
+welcome:"مرحباً بكم",
+organization:"جمعية الطلاب العامة في مسجد التوبة",
+
+heroText:"نعمل معاً في مسجد التوبة لجمع الطلاب وتعزيز التعليم والوحدة والأخلاق وخدمة المجتمع.",
+
+learnMore:"اعرف المزيد",
+register:"سجل الآن",
+
+aboutTitle:"من نحن",
+aboutSubtitle:"عن جمعية الطلاب العامة",
+aboutHeading:"جمعية الطلاب العامة",
+aboutText1:"جمعية الطلاب العامة في مسجد التوبة تجمع الطلاب لتعزيز التعليم والأخلاق والوحدة والعمل الاجتماعي.",
+aboutText2:"هدفنا تنمية المعرفة والأخوة والمسؤولية وخدمة المجتمع بين الطلاب.",
+aboutText3:"نعمل من أجل جيل يتمتع بالمعرفة والأخلاق الحميدة.",
+
+leadersTitle:"الإدارة",
+leadersSubtitle:"قيادة الجمعية",
+chairman:"الرئيس",
+viceChairman:"نائب الرئيس",
+secretary:"السكرتير",
+
+studentsTitle:"الطلاب",
+studentsSubtitle:"معلومات الطلاب",
+studentsCount:"الطلاب",
+programCount:"البرامج",
+leaderCount:"الإدارة",
+name:"الاسم",
+education:"المستوى التعليمي",
+group:"المجموعة",
+
+programsTitle:"البرامج",
+programsSubtitle:"برامج الجمعية",
+quran:"تعليم القرآن",
+quranText:"قراءة القرآن وحفظه وفهمه.",
+islamic:"التعليم الإسلامي",
+islamicText:"العقيدة والفقه والتاريخ والأخلاق.",
+community:"خدمة المجتمع",
+communityText:"خدمة المجتمع والمساعدة.",
+seminar:"الندوات",
+seminarText:"ندوات ودورات تدريبية للطلاب.",
+discussion:"النقاش",
+discussionText:"مناقشة قضايا الطلاب والمجتمع.",
+brotherhood:"الأخوة",
+brotherhoodText:"تعزيز المحبة والأخوة بين الطلاب.",
+
+announcementsTitle:"الإعلانات",
+announcementsSubtitle:"آخر الإعلانات",
+announcement1:"إعلان الاجتماع الأسبوعي",
+announcement1Text:"سيُعقد الاجتماع الأسبوعي للجمعية في مسجد التوبة.",
+announcement2:"تسجيل الطلاب",
+announcement2Text:"يمكن للطلاب الجدد التسجيل من خلال هذا الموقع.",
+announcement3:"العمل الاجتماعي",
+announcement3Text:"ندعو جميع الطلاب للمشاركة في العمل الاجتماعي القادم.",
+
+galleryTitle:"معرض الصور",
+gallerySubtitle:"صور أنشطتنا",
+
+eventsTitle:"الفعاليات",
+eventsSubtitle:"الفعاليات القادمة",
+event1:"اجتماع الطلاب",
+event1Text:"الاجتماع العام للطلاب في مسجد التوبة.",
+event2:"ندوة تعليمية",
+event2Text:"ندوة مخصصة للطلاب.",
+event3:"خدمة المجتمع",
+event3Text:"نشاط لخدمة المجتمع.",
+
+contactTitle:"اتصل بنا",
+contactSubtitle:"تواصل معنا",
+contactInfo:"معلومات الاتصال",
+address:"📍 العنوان",
+phone:"📞 الهاتف",
+workingHours:"🕐 ساعات العمل",
+hours:"الاثنين - الجمعة",
+sendMessage:"أرسل لنا رسالة",
+messageLabel:"الرسالة",
+send:"إرسال",
+messageSent:"تم إرسال رسالتك بنجاح!",
+
+registrationTitle:"تسجيل الطلاب",
+registrationSubtitle:"سجل هنا",
+fullName:"الاسم الكامل *",
+phoneLabel:"رقم الهاتف *",
+genderLabel:"الجنس *",
+choose:"اختر",
+male:"ذكر",
+female:"أنثى",
+ageLabel:"العمر *",
+educationLabel:"المستوى التعليمي *",
+other:"أخرى",
+addressLabel:"مكان السكن",
+expectationLabel:"ماذا تتوقع منا؟",
+submitRegistration:"إرسال التسجيل",
+
+adminTitle:"صفحة الإدارة",
+adminSubtitle:"تسجيل دخول الإدارة",
+login:"دخول",
+adminWelcome:"🎉 مرحباً بك أيها المدير!",
+announcementCount:"الإعلانات",
+logout:"تسجيل الخروج",
+
+footerText:"جمعية الطلاب العامة في مسجد التوبة.",
+quickLinks:"روابط سريعة",
+copyright:"© 2026 جمعية الطلاب العامة في مسجد التوبة. جميع الحقوق محفوظة."
+
+},
+
+
+en:{
+
+home:"HOME",
+about:"ABOUT",
+leaders:"LEADERSHIP",
+students:"STUDENTS",
+programs:"PROGRAMS",
+announcements:"ANNOUNCEMENTS",
+gallery:"GALLERY",
+events:"EVENTS",
+contact:"CONTACT",
+registration:"REGISTRATION",
+admin:"ADMIN",
+
+welcome:"WELCOME",
+organization:"General Students' Association of Masjida Tawbaa",
+
+heroText:"At Masjida Tawbaa, we bring students together to strengthen education, unity, good character and community service.",
+
+learnMore:"LEARN MORE",
+register:"REGISTER",
+
+aboutTitle:"ABOUT US",
+aboutSubtitle:"About the General Students' Association",
+aboutHeading:"General Students' Association",
+aboutText1:"The General Students' Association of Masjida Tawbaa brings students together to strengthen education, character, unity and community work.",
+aboutText2:"Our goal is to develop knowledge, brotherhood, responsibility and community service among students.",
+aboutText3:"We work to build a generation with knowledge and good character.",
+
+leadersTitle:"LEADERSHIP",
+leadersSubtitle:"Our Leadership",
+chairman:"Chairman",
+viceChairman:"Vice Chairman",
+secretary:"Secretary",
+
+studentsTitle:"STUDENTS",
+studentsSubtitle:"Student Information",
+studentsCount:"Students",
+programCount:"Programs",
+leaderCount:"Leaders",
+name:"Name",
+education:"Education Level",
+group:"Group",
+
+programsTitle:"PROGRAMS",
+programsSubtitle:"Our Programs",
+quran:"Quran Education",
+quranText:"Reading, memorizing and understanding the Holy Quran.",
+islamic:"Islamic Education",
+islamicText:"Aqeedah, Fiqh, history and Islamic character.",
+community:"Community Service",
+communityText:"Community service and support activities.",
+seminar:"Seminars",
+seminarText:"Training and educational seminars for students.",
+discussion:"Discussion",
+discussionText:"Discussions about student and community issues.",
+brotherhood:"Brotherhood",
+brotherhoodText:"Strengthening love and brotherhood among students.",
+
+announcementsTitle:"ANNOUNCEMENTS",
+announcementsSubtitle:"Latest Announcements",
+announcement1:"Weekly Meeting Announcement",
+announcement1Text:"The weekly association meeting will be held at Masjida Tawbaa.",
+announcement2:"Student Registration",
+announcement2Text:"New students can register through this website.",
+announcement3:"Community Service",
+announcement3Text:"All students are invited to participate in the upcoming community service activity.",
+
+galleryTitle:"PHOTO GALLERY",
+gallerySubtitle:"Photos of Our Activities",
+
+eventsTitle:"EVENTS",
+eventsSubtitle:"Upcoming Events",
+event1:"Student Meeting",
+event1Text:"General student meeting at Masjida Tawbaa.",
+event2:"Educational Seminar",
+event2Text:"A seminar prepared for students.",
+event3:"Community Service",
+event3Text:"Community service activity.",
+
+contactTitle:"CONTACT US",
+contactSubtitle:"Get in Touch",
+contactInfo:"Contact Information",
+address:"📍 Address",
+phone:"📞 Phone",
+workingHours:"🕐 Working Hours",
+hours:"Monday - Friday",
+sendMessage:"Send Us a Message",
+messageLabel:"Message",
+send:"SEND",
+messageSent:"Your message has been sent successfully!",
+
+registrationTitle:"STUDENT REGISTRATION",
+registrationSubtitle:"Register Here",
+fullName:"Full Name *",
+phoneLabel:"Phone Number *",
+genderLabel:"Gender *",
+choose:"Choose",
+male:"Male",
+female:"Female",
+ageLabel:"Age *",
+educationLabel:"Education Level *",
+other:"Other",
+addressLabel:"Address",
+expectationLabel:"What do you expect from us?",
+submitRegistration:"SUBMIT REGISTRATION",
+
+adminTitle:"ADMIN PAGE",
+adminSubtitle:"Admin Login",
+login:"LOGIN",
+adminWelcome:"🎉 Welcome Admin!",
+announcementCount:"Announcements",
+logout:"LOGOUT",
+
+footerText:"General Students' Association of Masjida Tawbaa.",
+quickLinks:"Quick Links",
+copyright:"© 2026 General Students' Association of Masjida Tawbaa. All Rights Reserved."
+
+},
+
+
+tr:{
+
+home:"ANA SAYFA",
+about:"HAKKIMIZDA",
+leaders:"YÖNETİM",
+students:"ÖĞRENCİLER",
+programs:"PROGRAMLAR",
+announcements:"DUYURULAR",
+gallery:"GALERİ",
+events:"ETKİNLİKLER",
+contact:"İLETİŞİM",
+registration:"KAYIT",
+admin:"YÖNETİCİ",
+
+welcome:"HOŞ GELDİNİZ",
+organization:"Mescid-i Tevbe Genel Öğrenciler Birliği",
+
+heroText:"Mescid-i Tevbe'de öğrencileri bir araya getirerek eğitimi, birliği, güzel ahlakı ve toplum hizmetini güçlendirmek için birlikte çalışıyoruz.",
+
+learnMore:"DAHA FAZLA BİLGİ",
+register:"KAYIT OL",
+
+aboutTitle:"HAKKIMIZDA",
+aboutSubtitle:"Genel Öğrenciler Birliği Hakkında",
+aboutHeading:"Genel Öğrenciler Birliği",
+aboutText1:"Mescid-i Tevbe Genel Öğrenciler Birliği; eğitim, ahlak, birlik ve sosyal çalışmaları güçlendirmek için öğrencileri bir araya getirir.",
+aboutText2:"Amacımız öğrenciler arasında bilgi, kardeşlik, sorumluluk ve toplum hizmetini geliştirmektir.",
+aboutText3:"Bilgili ve güzel ahlaklı bir nesil yetiştirmek için çalışıyoruz.",
+
+leadersTitle:"YÖNETİM",
+leadersSubtitle:"Dernek Yönetimi",
+chairman:"Başkan",
+viceChairman:"Başkan Yardımcısı",
+secretary:"Sekreter",
+
+studentsTitle:"ÖĞRENCİLER",
+studentsSubtitle:"Öğrenci Bilgileri",
+studentsCount:"Öğrenciler",
+programCount:"Programlar",
+leaderCount:"Yöneticiler",
+name:"İsim",
+education:"Eğitim Seviyesi",
+group:"Grup",
+
+programsTitle:"PROGRAMLAR",
+programsSubtitle:"Programlarımız",
+quran:"Kur'an Eğitimi",
+quranText:"Kur'an-ı Kerim'i okuma, ezberleme ve anlama.",
+islamic:"İslami Eğitim",
+islamicText:"Akaid, fıkıh, tarih ve ahlak eğitimi.",
+community:"Toplum Hizmeti",
+communityText:"Topluma hizmet ve yardım faaliyetleri.",
+seminar:"Seminerler",
+seminarText:"Öğrenciler için eğitim ve seminerler.",
+discussion:"Tartışma",
+discussionText:"Öğrenci ve toplum konuları hakkında görüşmeler.",
+brotherhood:"Kardeşlik",
+brotherhoodText:"Öğrenciler arasında sevgi ve kardeşliği güçlendirmek.",
+
+announcementsTitle:"DUYURULAR",
+announcementsSubtitle:"Son Duyurular",
+announcement1:"Haftalık Toplantı Duyurusu",
+announcement1Text:"Haftalık dernek toplantısı Mescid-i Tevbe'de yapılacaktır.",
+announcement2:"Öğrenci Kaydı",
+announcement2Text:"Yeni öğrenciler bu web sitesi üzerinden kayıt olabilir.",
+announcement3:"Toplum Hizmeti",
+announcement3Text:"Tüm öğrencileri yaklaşan toplum hizmetine katılmaya davet ediyoruz.",
+
+galleryTitle:"FOTOĞRAF GALERİSİ",
+gallerySubtitle:"Faaliyetlerimizden Fotoğraflar",
+
+eventsTitle:"ETKİNLİKLER",
+eventsSubtitle:"Yaklaşan Etkinlikler",
+event1:"Öğrenci Toplantısı",
+event1Text:"Mescid-i Tevbe'de genel öğrenci toplantısı.",
+event2:"Eğitim Semineri",
+event2Text:"Öğrenciler için hazırlanan seminer.",
+event3:"Toplum Hizmeti",
+event3Text:"Toplum hizmeti etkinliği.",
+
+contactTitle:"BİZE ULAŞIN",
+contactSubtitle:"İletişime Geçin",
+contactInfo:"İletişim Bilgileri",
+address:"📍 Adres",
+phone:"📞 Telefon",
+workingHours:"🕐 Çalışma Saatleri",
+hours:"Pazartesi - Cuma",
+sendMessage:"Bize Mesaj Gönder",
+messageLabel:"Mesaj",
+send:"GÖNDER",
+messageSent:"Mesajınız başarıyla gönderildi!",
+
+registrationTitle:"ÖĞRENCİ KAYDI",
+registrationSubtitle:"Buradan Kayıt Olun",
+fullName:"Ad Soyad *",
+phoneLabel:"Telefon Numarası *",
+genderLabel:"Cinsiyet *",
+choose:"Seçiniz",
+male:"Erkek",
+female:"Kadın",
+ageLabel:"Yaş *",
+educationLabel:"Eğitim Seviyesi *",
+other:"Diğer",
+addressLabel:"Adres",
+expectationLabel:"Bizden beklentiniz nedir?",
+submitRegistration:"KAYDI GÖNDER",
+
+adminTitle:"YÖNETİCİ SAYFASI",
+adminSubtitle:"Yönetici Girişi",
+login:"GİRİŞ",
+adminWelcome:"🎉 Hoş Geldiniz Yönetici!",
+announcementCount:"Duyurular",
+logout:"ÇIKIŞ",
+
+footerText:"Mescid-i Tevbe Genel Öğrenciler Birliği.",
+quickLinks:"Hızlı Bağlantılar",
+copyright:"© 2026 Mescid-i Tevbe Genel Öğrenciler Birliği. Tüm Hakları Saklıdır."
+
+}
+
+};
+
+
+
+/* =====================================================
+   LANGUAGE FUNCTION
+===================================================== */
+
+function changeLanguage(language){
+
+const lang=translations[language];
+
+if(!lang)return;
+
+document
+.querySelectorAll("[data-i18n]")
+.forEach(element=>{
+
+const key=element.getAttribute("data-i18n");
+
+if(lang[key]){
+element.textContent=lang[key];
+}
+
+});
+
+
+if(language==="ar"){
+
+document.documentElement.dir="rtl";
+document.documentElement.lang="ar";
+
+}else{
+
+document.documentElement.dir="ltr";
+document.documentElement.lang=language;
+
+}
+
+
+localStorage.setItem(
+"selectedLanguage",
+language
+);
+
+}
+
+
+
+/* =====================================================
+   MOBILE MENU
+===================================================== */
+
+function toggleMenu(){
+
+document
+.getElementById("navMenu")
+.classList.toggle("active");
+
+}
+
+
+document
+.querySelectorAll("nav a")
+.forEach(link=>{
+
+link.addEventListener("click",()=>{
+
+document
+.getElementById("navMenu")
+.classList.remove("active");
+
+});
+
+});
+
+
+
+/* =====================================================
+   CONTACT
+===================================================== */
+
+function sendMessage(event){
+
+event.preventDefault();
+
+const message=
+document.getElementById("contactMessage");
+
+message.style.display="block";
+
+event.target.reset();
+
+setTimeout(()=>{
+
+message.style.display="none";
+
+},4000);
+
+}
+
+
+
+/* =====================================================
+   REGISTRATION
+===================================================== */
+
+function registerStudent(event){
+
+event.preventDefault();
+
+const name=
+document.getElementById("studentName").value;
+
+const phone=
+document.getElementById("studentPhone").value;
+
+const gender=
+document.getElementById("gender").value;
+
+const education=
+document.getElementById("education").value;
+
+
+if(!name || !phone || !gender || !education){
+
+alert("Please complete all required fields.");
+
+return;
+
+}
+
+
+const message=
+document.getElementById("registrationMessage");
+
+const language=
+localStorage.getItem("selectedLanguage")||"om";
+
+
+if(language==="om"){
+
+message.textContent=
+"Galatoomi "+name+"! Galmeen kee milkaa'inaan fudhatameera.";
+
+}
+
+else if(language==="am"){
+
+message.textContent=
+"እናመሰግናለን "+name+"! ምዝገባዎ በተሳካ ሁኔታ ተቀባ።";
+
+}
+
+else if(language==="ar"){
+
+message.textContent=
+"شكراً "+name+"! تم استلام تسجيلك بنجاح.";
+
+}
+
+else if(language==="tr"){
+
+message.textContent=
+"Teşekkürler "+name+"! Kaydınız başarıyla alındı.";
+
+}
+
+else{
+
+message.textContent=
+"Thank you "+name+"! Your registration was received successfully.";
+
+}
+
+
+message.style.display="block";
+
+event.target.reset();
+
+
+setTimeout(()=>{
+
+message.style.display="none";
+
+},5000);
+
+}
+
+
+
+/* =====================================================
+   ADMIN LOGIN
+===================================================== */
+
+function adminLogin(event){
+
+event.preventDefault();
+
+const username=
+document.getElementById("adminUsername").value;
+
+const password=
+document.getElementById("adminPassword").value;
+
+const message=
+document.getElementById("adminMessage");
+
+
+/*
+ DEMO LOGIN
+
+ Username: admin
+ Password: admin123
+
+ NOTE:
+ This is only frontend demo.
+ Real authentication requires backend.
+*/
+
+
+if(username==="admin" && password==="admin123"){
+
+message.textContent="Login successful.";
+
+message.style.display="block";
+
+document
+.getElementById("adminDashboard")
+.style.display="block";
+
+}else{
+
+message.textContent=
+"Incorrect username or password.";
+
+message.style.display="block";
+
+}
+
+}
+
+
+
+/* =====================================================
+   ADMIN LOGOUT
+===================================================== */
+
+function adminLogout(){
+
+document
+.getElementById("adminDashboard")
+.style.display="none";
+
+document
+.getElementById("adminMessage")
+.textContent="";
+
+document
+.getElementById("adminUsername")
+.value="";
+
+document
+.getElementById("adminPassword")
+.value="";
+
+}
+
+
+
+/* =====================================================
+   LOAD LANGUAGE
+===================================================== */
+
+document.addEventListener(
+"DOMContentLoaded",
+()=>{
+
+const saved=
+localStorage.getItem("selectedLanguage")||"om";
+
+const selector=
+document.getElementById("languageSelect");
+
+selector.value=saved;
+
+changeLanguage(saved);
+
+});
+
+</script>
+
+</body>
+  </html><!DOCTYPE html>
+<html lang="om" dir="ltr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Jem'aa Barattoota Waliigalaa - Masjida Tawbaa</title>
+
+<style>
+
+/* =========================
+   RESET
+========================= */
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    scroll-behavior:smooth;
+}
+
+body{
+    font-family:Arial, Helvetica, sans-serif;
+    background:#f5f8f7;
+    color:#222;
+    line-height:1.7;
+}
+
+a{
+    text-decoration:none;
+}
+
+button,
+input,
+select,
+textarea{
+    font-family:inherit;
+}
+
+.container{
+    width:90%;
+    max-width:1200px;
+    margin:auto;
+}
+
+.section{
+    padding:80px 0;
+}
+
+.section-title{
+    text-align:center;
+    margin-bottom:45px;
+}
+
+.section-title h2{
+    color:#075e54;
+    font-size:36px;
+    margin-bottom:10px;
+}
+
+.section-title p{
+    color:#777;
+}
+
+.btn{
+    display:inline-block;
+    background:#075e54;
+    color:white;
+    padding:13px 25px;
+    border:none;
+    border-radius:7px;
+    cursor:pointer;
+    font-weight:bold;
+    transition:.3s;
+}
+
+.btn:hover{
+    background:#043f39;
+    transform:translateY(-2px);
+}
+
+.btn-yellow{
+    background:#ffd54f;
+    color:#222;
+}
+
+.btn-yellow:hover{
+    background:#ffca28;
+}
+
+
+/* =========================
+   HEADER
+========================= */
+
+header{
+    background:#075e54;
+    color:white;
+    position:sticky;
+    top:0;
+    z-index:1000;
+    box-shadow:0 2px 10px rgba(0,0,0,.15);
+}
+
+.navbar{
+    min-height:75px;
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+}
+
+.logo{
+    font-size:20px;
+    font-weight:bold;
+}
+
+.logo span{
+    color:#ffd54f;
+}
+
+nav{
+    display:flex;
+    gap:15px;
+    align-items:center;
+}
+
+nav a{
+    color:white;
+    font-size:13px;
+    font-weight:bold;
+    transition:.3s;
+}
+
+nav a:hover{
+    color:#ffd54f;
+}
+
+.menu-btn{
+    display:none;
+    font-size:28px;
+    cursor:pointer;
+}
+
+.language select{
+    padding:7px 9px;
+    border:none;
+    border-radius:6px;
+    color:#075e54;
+    font-weight:bold;
+    cursor:pointer;
+}
+
+
+/* =========================
+   HOME
+========================= */
+
+#home{
+    min-height:90vh;
+    display:flex;
+    align-items:center;
+    text-align:center;
+    color:white;
+
+    background:
+    linear-gradient(
+        rgba(0,70,62,.86),
+        rgba(0,40,35,.92)
+    ),
+    url("https://images.unsplash.com/photo-1542816417-098367d7f2f9")
+    center/cover no-repeat;
+}
+
+.hero-content{
+    max-width:850px;
+    margin:auto;
+}
+
+.hero-content h1{
+    font-size:50px;
+    margin-bottom:20px;
+}
+
+.hero-content h1 span{
+    color:#ffd54f;
+}
+
+.hero-content p{
+    font-size:20px;
+    margin-bottom:30px;
+}
+
+.hero-buttons{
+    display:flex;
+    justify-content:center;
+    gap:15px;
+    flex-wrap:wrap;
+}
+
+
+/* =========================
+   ABOUT
+========================= */
+
+.about-content{
+    display:grid;
+    grid-template-columns:1fr 1fr;
+    gap:40px;
+    align-items:center;
+}
+
+.about-image img{
+    width:100%;
+    height:380px;
+    object-fit:cover;
+    border-radius:15px;
+}
+
+.about-text h3{
+    color:#075e54;
+    font-size:28px;
+    margin-bottom:15px;
+}
+
+.about-text p{
+    color:#555;
+    margin-bottom:15px;
+}
+
+
+/* =========================
+   HOGGANSA
+========================= */
+
+.leaders{
+    display:grid;
+    grid-template-columns:repeat(3,1fr);
+    gap:25px;
+}
+
+.leader-card{
+    background:white;
+    border-radius:12px;
+    overflow:hidden;
+    text-align:center;
+    box-shadow:0 5px 20px rgba(0,0,0,.08);
+}
+
+.leader-card img{
+    width:100%;
+    height:280px;
+    object-fit:cover;
+}
+
+.leader-info{
+    padding:20px;
+}
+
+.leader-info h3{
+    color:#075e54;
+}
+
+.leader-info p{
+    color:#777;
+}
+
+
+/* =========================
+   BARATTOOTA
+========================= */
+
+.student-stats{
+    display:grid;
+    grid-template-columns:repeat(3,1fr);
+    gap:25px;
+    margin-bottom:40px;
+}
+
+.stat-card{
+    background:#075e54;
+    color:white;
+    padding:30px;
+    text-align:center;
+    border-radius:12px;
+}
+
+.stat-card h3{
+    font-size:40px;
+    color:#ffd54f;
+}
+
+.student-table{
+    background:white;
+    padding:25px;
+    border-radius:12px;
+    overflow-x:auto;
+}
+
+table{
+    width:100%;
+    border-collapse:collapse;
+}
+
+th,td{
+    padding:14px;
+    text-align:left;
+    border-bottom:1px solid #ddd;
+}
+
+th{
+    background:#075e54;
+    color:white;
+}
+
+
+/* =========================
+   SAGAANTAA
+========================= */
+
+.program{
+    background:#eaf5f2;
+}
+
+.programs{
+    display:grid;
+    grid-template-columns:repeat(3,1fr);
+    gap:25px;
+}
+
+.program-card{
+    background:white;
+    padding:30px;
+    border-radius:12px;
+    border-top:5px solid #075e54;
+    box-shadow:0 5px 15px rgba(0,0,0,.07);
+}
+
+.program-card .icon{
+    font-size:40px;
+}
+
+.program-card h3{
+    color:#075e54;
+    margin:10px 0;
+}
+
+
+/* =========================
+   BEEKSISA
+========================= */
+
+.announcements{
+    display:grid;
+    gap:20px;
+}
+
+.announcement{
+    background:white;
+    padding:25px;
+    border-left:5px solid #075e54;
+    border-radius:8px;
+    box-shadow:0 4px 12px rgba(0,0,0,.06);
+}
+
+.announcement h3{
+    color:#075e54;
+}
+
+.date{
+    color:#999;
+    font-size:14px;
+}
+
+
+/* =========================
+   GALLERY
+========================= */
+
+.gallery{
+    display:grid;
+    grid-template-columns:repeat(3,1fr);
+    gap:15px;
+}
+
+.gallery-item{
+    height:250px;
+    overflow:hidden;
+    border-radius:10px;
+}
+
+.gallery-item img{
+    width:100%;
+    height:100%;
+    object-fit:cover;
+    transition:.4s;
+}
+
+.gallery-item:hover img{
+    transform:scale(1.1);
+}
+
+
+/* =========================
+   EVENTS
+========================= */
+
+.events{
+    display:grid;
+    grid-template-columns:repeat(3,1fr);
+    gap:25px;
+}
+
+.event-card{
+    background:white;
+    border-radius:12px;
+    overflow:hidden;
+    box-shadow:0 5px 18px rgba(0,0,0,.08);
+}
+
+.event-date{
+    background:#075e54;
+    color:white;
+    text-align:center;
+    padding:20px;
+}
+
+.event-date h3{
+    font-size:30px;
+    color:#ffd54f;
+}
+
+.event-content{
+    padding:22px;
+}
+
+.event-content h3{
+    color:#075e54;
+}
+
+
+/* =========================
+   CONTACT
+========================= */
+
+.contact-wrapper{
+    display:grid;
+    grid-template-columns:1fr 1fr;
+    gap:35px;
+}
+
+.contact-info,
+.contact-form{
+    background:white;
+    padding:30px;
+    border-radius:12px;
+    box-shadow:0 5px 18px rgba(0,0,0,.07);
+}
+
+.contact-info h3,
+.contact-form h3{
+    color:#075e54;
+    margin-bottom:20px;
+}
+
+.contact-item{
+    margin-bottom:20px;
+}
+
+.contact-item strong{
+    display:block;
+    color:#075e54;
+}
+
+
+/* =========================
+   FORM
+========================= */
+
+.registration{
+    background:#eaf5f2;
+}
+
+.form-box{
+    max-width:850px;
+    margin:auto;
+    background:white;
+    padding:35px;
+    border-radius:15px;
+    box-shadow:0 5px 20px rgba(0,0,0,.08);
+}
+
+.form-grid{
+    display:grid;
+    grid-template-columns:1fr 1fr;
+    gap:20px;
+}
+
+.form-group{
+    margin-bottom:18px;
+}
+
+.form-group.full{
+    grid-column:1/-1;
+}
+
+label{
+    display:block;
+    font-weight:bold;
+    margin-bottom:7px;
+}
+
+input,
+select,
+textarea{
+    width:100%;
+    padding:13px;
+    border:1px solid #ccc;
+    border-radius:7px;
+    outline:none;
+}
+
+input:focus,
+select:focus,
+textarea:focus{
+    border-color:#075e54;
+}
+
+textarea{
+    min-height:120px;
+    resize:vertical;
+}
+
+
+/* =========================
+   ADMIN
+========================= */
+
+.admin-section{
+    background:#f1f3f4;
+}
+
+.admin-box{
+    max-width:500px;
+    margin:auto;
+    background:white;
+    padding:35px;
+    border-radius:12px;
+    box-shadow:0 5px 20px rgba(0,0,0,.08);
+}
+
+.admin-dashboard{
+    display:none;
+    margin-top:30px;
+}
+
+.dashboard-cards{
+    display:grid;
+    grid-template-columns:repeat(3,1fr);
+    gap:20px;
+}
+
+.dashboard-card{
+    background:#075e54;
+    color:white;
+    padding:25px;
+    text-align:center;
+    border-radius:10px;
+}
+
+.dashboard-card h3{
+    font-size:35px;
+    color:#ffd54f;
+}
+
+
+/* =========================
+   MESSAGE
+========================= */
+
+.message{
+    display:none;
+    padding:12px;
+    background:#d1fae5;
+    color:#065f46;
+    border-radius:6px;
+    margin-top:15px;
+}
+
+
+/* =========================
+   FOOTER
+========================= */
+
+footer{
+    background:#043c36;
+    color:white;
+    padding:45px 0 20px;
+}
+
+.footer-content{
+    display:grid;
+    grid-template-columns:repeat(3,1fr);
+    gap:30px;
+    margin-bottom:30px;
+}
+
+.footer-content h3{
+    color:#ffd54f;
+    margin-bottom:15px;
+}
+
+.footer-content a{
+    display:block;
+    color:#ddd;
+    margin-bottom:8px;
+}
+
+.footer-bottom{
+    border-top:1px solid rgba(255,255,255,.2);
+    padding-top:20px;
+    text-align:center;
+}
+
+
+/* =========================
+   RTL
+========================= */
+
+html[dir="rtl"] body{
+    direction:rtl;
+}
+
+html[dir="rtl"] th,
+html[dir="rtl"] td{
+    text-align:right;
+}
+
+html[dir="rtl"] .announcement{
+    border-left:none;
+    border-right:5px solid #075e54;
+}
+
+
+/* =========================
+   MOBILE
+========================= */
+
+@media(max-width:1000px){
+
+    nav{
+        gap:9px;
+    }
+
+    nav a{
+        font-size:11px;
+    }
+
+    .hero-content h1{
+        font-size:42px;
+    }
+
+    .leaders,
+    .programs,
+    .events{
+        grid-template-columns:repeat(2,1fr);
+    }
+
+    .gallery{
+        grid-template-columns:repeat(2,1fr);
+    }
+}
+
+
+@media(max-width:750px){
+
+    .menu-btn{
+        display:block;
+    }
+
+    nav{
+        display:none;
+        position:absolute;
+        top:75px;
+        left:0;
+        width:100%;
+        background:#075e54;
+        padding:20px;
+        flex-direction:column;
+        text-align:center;
+    }
+
+    nav.active{
+        display:flex;
+    }
+
+    nav a{
+        font-size:15px;
+        padding:7px;
+    }
+
+    .language{
+        margin-top:10px;
+    }
+
+    .hero-content h1{
+        font-size:34px;
+    }
+
+    .hero-content p{
+        font-size:17px;
+    }
+
+    .about-content,
+    .contact-wrapper{
+        grid-template-columns:1fr;
+    }
+
+    .leaders,
+    .programs,
+    .events,
+    .student-stats,
+    .dashboard-cards{
+        grid-template-columns:1fr;
+    }
+
+    .gallery{
+        grid-template-columns:1fr;
+    }
+
+    .form-grid{
+        grid-template-columns:1fr;
+    }
+
+    .form-group.full{
+        grid-column:auto;
+    }
+
+    .footer-content{
+        grid-template-columns:1fr;
+    }
+}
+
+</style>
+</head>
+
+
+<body>
+
+
+<!-- =========================
+     HEADER
+========================= -->
+
+<header>
+
+<div class="container navbar">
+
+<div class="logo">
+    Masjida <span>Tawbaa</span>
+</div>
+
+<div class="menu-btn" onclick="toggleMenu()">☰</div>
+
+<nav id="navMenu">
+
+<a href="#home" data-i18n="home">HOME</a>
+<a href="#about" data-i18n="about">ABOUT</a>
+<a href="#hoggansa" data-i18n="leaders">HOGGANSA</a>
+<a href="#barattoota" data-i18n="students">BARATTOOTA</a>
+<a href="#sagantaa" data-i18n="programs">SAGAANTAA</a>
+<a href="#beeksisa" data-i18n="announcements">BEEKSISA</a>
+<a href="#gallery" data-i18n="gallery">GALLERY</a>
+<a href="#events" data-i18n="events">EVENTS</a>
+<a href="#contact" data-i18n="contact">CONTACT</a>
+<a href="#registration" data-i18n="registration">REGISTRATION</a>
+<a href="#admin" data-i18n="admin">ADMIN</a>
+
+<div class="language">
+
+<select id="languageSelect" onchange="changeLanguage(this.value)">
+
+<option value="om">🇪🇹 Oromoo</option>
+<option value="am">🇪🇹 አማርኛ</option>
+<option value="ar">🇸🇦 العربية</option>
+<option value="en">🇬🇧 English</option>
+<option value="tr">🇹🇷 Türkçe</option>
+
+</select>
+
+</div>
+
+</nav>
+
+</div>
+
+</header>
+
+
+
+<!-- =========================
+     HOME
+========================= -->
+
+<section id="home">
+
+<div class="container hero-content">
+
+<h1>
+
+<span data-i18n="welcome">
+Baga Nagaan Dhuftan
+</span>
+
+<br>
+
+<span data-i18n="organization">
+Jem'aa Barattoota Waliigalaa
+</span>
+
+</h1>
+
+<p data-i18n="heroText">
+
+Masjida Tawbaa keessatti barattoota walitti
+fiduun barnoota, tokkummaa, naamusa fi
+tajaajila hawaasaa cimsuuf waliin hojjenna.
+
+</p>
+
+<div class="hero-buttons">
+
+<a href="#about"
+class="btn btn-yellow"
+data-i18n="learnMore">
+Waa'ee Keenya
+</a>
+
+<a href="#registration"
+class="btn"
+data-i18n="register">
+Galmaa'i
+</a>
+
+</div>
+
+</div>
+
+</section>
+
+
+
+<!-- =========================
+     ABOUT
+========================= -->
+
+<section class="section" id="about">
+
+<div class="container">
+
+<div class="section-title">
+
+<h2 data-i18n="aboutTitle">
+ABOUT KEENYA
+</h2>
+
+<p data-i18n="aboutSubtitle">
+Waa'ee Jem'aa Barattoota Waliigalaa
+</p>
+
+</div>
+
+
+<div class="about-content">
+
+<div class="about-image">
+
+<img
+src="https://images.unsplash.com/photo-1542816417-098367d7f2f9"
+alt="Masjida Tawbaa">
+
+</div>
+
+
+<div class="about-text">
+
+<h3 data-i18n="aboutHeading">
+Jem'aa Barattoota Waliigalaa
+</h3>
+
+<p data-i18n="aboutText1">
+
+Jem'aa Barattoota Waliigalaa Masjida Tawbaa
+jechuun barattoota walitti fiduun barnoota,
+naamusa, tokkummaa fi hojii hawaasummaa
+cimsuuf kan hundaa'e dha.
+
+</p>
+
+<p data-i18n="aboutText2">
+
+Kaayyoon keenya barattoota keessatti
+beekumsa, obbolummaa, itti gaafatamummaa
+fi tajaajila hawaasaa guddisuudha.
+
+</p>
+
+<p data-i18n="aboutText3">
+
+Hawaasa keessatti dhaloota beekumsa,
+naamusa fi hojii gaarii qabu horachuuf
+tattaaffii goona.
+
+</p>
+
+</div>
+
+</div>
+
+</div>
+
+</section>
+
+
+
+<!-- =========================
+     HOGGANSA
+========================= -->
+
+<section class="section" id="hoggansa">
+
+<div class="container">
+
+<div class="section-title">
+
+<h2 data-i18n="leadersTitle">
+HOGGANSA
+</h2>
+
+<p data-i18n="leadersSubtitle">
+Hoggantoota Jem'aa Keenya
+</p>
+
+</div>
+
+
+<div class="leaders">
+
+
+<div class="leader-card">
+
+<img
+src="https://images.unsplash.com/photo-1560250097-0b93528c311a"
+alt="Leader">
+
+<div class="leader-info">
+
+<h3>Ahmed Mohammed</h3>
+
+<p data-i18n="chairman">
+Chairman / Hogganaa
+</p>
+
+</div>
+
+</div>
+
+
+
+<div class="leader-card">
+
+<img
+src="https://images.unsplash.com/photo-1573496359142-b8d87734a5a2"
+alt="Leader">
+
+<div class="leader-info">
+
+<h3>Fatima Ali</h3>
+
+<p data-i18n="viceChairman">
+Itti Aanaa Hogganaa
+</p>
+
+</div>
+
+</div>
+
+
+
+<div class="leader-card">
+
+<img
+src="https://images.unsplash.com/photo-1519085360753-af0119f7cbe7"
+alt="Leader">
+
+<div class="leader-info">
+
+<h3>Abdullahi Hassan</h3>
+
+<p data-i18n="secretary">
+Secretary / Barreessaa
+</p>
+
+</div>
+
+</div>
+
+</div>
+
+</div>
+
+</section>
+
+
+
+<!-- =========================
+     BARATTOOTA
+========================= -->
+
+<section class="section" id="barattoota">
+
+<div class="container">
+
+<div class="section-title">
+
+<h2 data-i18n="studentsTitle">
+BARATTOOTA
+</h2>
+
+<p data-i18n="studentsSubtitle">
+Odeeffannoo Barattoota Jem'aa
+</p>
+
+</div>
+
+
+<div class="student-stats">
+
+<div class="stat-card">
+
+<h3>250+</h3>
+
+<p data-i18n="studentsCount">
+Barattoota
+</p>
+
+</div>
+
+
+<div class="stat-card">
+
+<h3>15+</h3>
+
+<p data-i18n="programCount">
+Sagantaa
+</p>
+
+</div>
+
+
+<div class="stat-card">
+
+<h3>10+</h3>
+
+<p data-i18n="leaderCount">
+Hoggantoota
+</p>
+
+</div>
+
+</div>
+
+
+<div class="student-table">
+
+<table>
+
+<thead>
+
+<tr>
+
+<th>#</th>
+
+<th data-i18n="name">
+Maqaa
+</th>
+
+<th data-i18n="education">
+Sadarkaa
+</th>
+
+<th data-i18n="group">
+Garee
+</th>
+
+</tr>
+
+</thead>
+
+<tbody>
+
+<tr>
+<td>1</td>
+<td>Abdalla Umar</td>
+<td>University</td>
+<td>Garee A</td>
+</tr>
+
+<tr>
+<td>2</td>
+<td>Mohammed Ali</td>
+<td>College</td>
+<td>Garee B</td>
+</tr>
+
+<tr>
+<td>3</td>
+<td>Hawa Ahmed</td>
+<td>University</td>
+<td>Garee A</td>
+</tr>
+
+<tr>
+<td>4</td>
+<td>Fatima Hassan</td>
+<td>High School</td>
+<td>Garee C</td>
+</tr>
+
+</tbody>
+
+</table>
+
+</div>
+
+</div>
+
+</section>
+
+
+
+<!-- =========================
+     SAGAANTAA
+========================= -->
+
+<section class="section program" id="sagantaa">
+
+<div class="container">
+
+<div class="section-title">
+
+<h2 data-i18n="programsTitle">
+SAGAANTAA
+</h2>
+
+<p data-i18n="programsSubtitle">
+Sagantaalee Jem'aa
+</p>
+
+</div>
+
+
+<div class="programs">
+
+
+<div class="program-card">
+
+<div class="icon">📖</div>
+
+<h3 data-i18n="quran">
+Barnoota Qur'aanaa
+</h3>
+
+<p data-i18n="quranText">
+Qur'aana Qulqulluu dubbisuu,
+hifzii fi hubannoo isaa cimsuu.
+</p>
+
+</div>
+
+
+<div class="program-card">
+
+<div class="icon">🕌</div>
+
+<h3 data-i18n="islamic">
+Barnoota Islaamaa
+</h3>
+
+<p data-i18n="islamicText">
+Barnoota Aqiidaa, Fiqhii,
+Seenaa fi Akhlaaqaa.
+</p>
+
+</div>
+
+
+<div class="program-card">
+
+<div class="icon">🤝</div>
+
+<h3 data-i18n="community">
+Hojii Hawaasummaa
+</h3>
+
+<p data-i18n="communityText">
+Hawaasa keessatti hojii
+tajaajilaa fi gargaarsaa.
+</p>
+
+</div>
+
+
+<div class="program-card">
+
+<div class="icon">🎓</div>
+
+<h3 data-i18n="seminar">
+Seminaara
+</h3>
+
+<p data-i18n="seminarText">
+Barattootaaf leenjii fi
+seminaara adda addaa.
+</p>
+
+</div>
+
+
+<div class="program-card">
+
+<div class="icon">💡</div>
+
+<h3 data-i18n="discussion">
+Marii
+</h3>
+
+<p data-i18n="discussionText">
+Dhimmoota barattootaa fi
+hawaasaa irratti marii.
+</p>
+
+</div>
+
+
+<div class="program-card">
+
+<div class="icon">❤️</div>
+
+<h3 data-i18n="brotherhood">
+Obbolummaa
+</h3>
+
+<p data-i18n="brotherhoodText">
+Jaalalaa fi obbolummaa
+barattoota gidduutti cimsuu.
+</p>
+
+</div>
+
+</div>
+
+</div>
+
+</section>
+
+
+
+<!-- =========================
+     BEEKSISA
+========================= -->
+
+<section class="section" id="beeksisa">
+
+<div class="container">
+
+<div class="section-title">
+
+<h2 data-i18n="announcementsTitle">
+BEEKSISA
+</h2>
+
+<p data-i18n="announcementsSubtitle">
+Beeksisa Haaraa
+</p>
+
+</div>
+
+
+<div class="announcements">
+
+
+<div class="announcement">
+
+<div class="date">
+August 14, 2026
+</div>
+
+<h3 data-i18n="announcement1">
+Beeksisa Walga'ii Torbanii
+</h3>
+
+<p data-i18n="announcement1Text">
+
+Walga'iin Jem'aa torban kanaa
+Masjida Tawbaa keessatti ni gaggeeffama.
+Hirmaannaan keessan barbaachisaa dha.
+
+</p>
+
+</div>
+
+
+<div class="announcement">
+
+<div class="date">
+August 10, 2026
+</div>
+
+<h3 data-i18n="announcement2">
+Galmee Barattootaa
+</h3>
+
+<p data-i18n="announcement2Text">
+
+Barattoonni haaraan website kana
+irraa galmaa'uu ni dandeessu.
+
+</p>
+
+</div>
+
+
+<div class="announcement">
+
+<div class="date">
+August 05, 2026
+</div>
+
+<h3 data-i18n="announcement3">
+Hojii Hawaasummaa
+</h3>
+
+<p data-i18n="announcement3Text">
+
+Hojii tajaajila hawaasaa dhufuuf jiru
+irratti barattoonni hundi akka hirmaattan
+isin beeksifna.
+
+</p>
+
+</div>
+
+</div>
+
+</div>
+
+</section>
+
+
+
+<!-- =========================
+     GALLERY
+========================= -->
+
+<section class="section" id="gallery">
+
+<div class="container">
+
+<div class="section-title">
+
+<h2 data-i18n="galleryTitle">
+SUURAA / GALLERY
+</h2>
+
+<p data-i18n="gallerySubtitle">
+Suuraalee Hojiiwwan Keenya
+</p>
+
+</div>
+
+
+<div class="gallery">
+
+<div class="gallery-item">
+<img
+src="https://images.unsplash.com/photo-1519817650390-64a93db511aa"
+alt="Gallery">
+</div>
+
+<div class="gallery-item">
+<img
+src="https://images.unsplash.com/photo-1591604129939-f1efa4d9f7fa"
+alt="Gallery">
+</div>
+
+<div class="gallery-item">
+<img
+src="https://images.unsplash.com/photo-1542816417-098367d7f2f9"
+alt="Gallery">
+</div>
+
+<div class="gallery-item">
+<img
+src="https://images.unsplash.com/photo-1564769625905-50e93615e769"
+alt="Gallery">
+</div>
+
+<div class="gallery-item">
+<img
+src="https://images.unsplash.com/photo-1609599006353-e629aaabfeae"
+alt="Gallery">
+</div>
+
+<div class="gallery-item">
+<img
+src="https://images.unsplash.com/photo-1585036156171-384164a8c675"
+alt="Gallery">
+</div>
+
+</div>
+
+</div>
+
+</section>
+
+
+
+<!-- =========================
+     EVENTS
+========================= -->
+
+<section class="section" id="events">
+
+<div class="container">
+
+<div class="section-title">
+
+<h2 data-i18n="eventsTitle">
+EVENTS
+</h2>
+
+<p data-i18n="eventsSubtitle">
+Sagantaalee fi Events Dhufan
+</p>
+
+</div>
+
+
+<div class="events">
+
+
+<div class="event-card">
+
+<div class="event-date">
+
+<p>August</p>
+
+<h3>20</h3>
+
+<p>2026</p>
+
+</div>
+
+<div class="event-content">
+
+<h3 data-i18n="event1">
+Walga'ii Barattootaa
+</h3>
+
+<p data-i18n="event1Text">
+Walga'ii waliigalaa barattootaa
+Masjida Tawbaa keessatti.
+</p>
+
+</div>
+
+</div>
+
+
+<div class="event-card">
+
+<div class="event-date">
+
+<p>August</p>
+
+<h3>25</h3>
+
+<p>2026</p>
+
+</div>
+
+<div class="event-content">
+
+<h3 data-i18n="event2">
+Seminaara Barnootaa
+</h3>
+
+<p data-i18n="event2Text">
+Seminaara barattootaaf qophaa'e.
+</p>
+
+</div>
+
+</div>
+
+
+<div class="event-card">
+
+<div class="event-date">
+
+<p>September</p>
+
+<h3>05</h3>
+
+<p>2026</p>
+
+</div>
+
+<div class="event-content">
+
+<h3 data-i18n="event3">
+Hojii Hawaasummaa
+</h3>
+
+<p data-i18n="event3Text">
+Hojii tajaajila hawaasaa waliin ni gaggeessina.
+</p>
+
+</div>
+
+</div>
+
+</div>
+
+</div>
+
+</section>
+
+
+
+<!-- =========================
+     CONTACT
+========================= -->
+
+<section class="section" id="contact">
+
+<div class="container">
+
+<div class="section-title">
+
+<h2 data-i18n="contactTitle">
+NU QUNNAMI
+</h2>
+
+<p data-i18n="contactSubtitle">
+Nu qunnami
+</p>
+
+</div>
+
+
+<div class="contact-wrapper">
+
+
+<div class="contact-info">
+
+<h3 data-i18n="contactInfo">
+Odeeffannoo Qunnamtii
+</h3>
+
+
+<div class="contact-item">
+
+<strong data-i18n="address">
+📍 Teessoo
+</strong>
+
+<p>
+Masjida Tawbaa
+</p>
+
+</div>
+
+
+<div class="contact-item">
+
+<strong data-i18n="phone">
+📞 Bilbila
+</strong>
+
+<p>
++251 9XX XXX XXX
+</p>
+
+</div>
+
+
+<div class="contact-item">
+
+<strong>Email</strong>
+
+<p>
+info@tawbaa.com
+</p>
+
+</div>
+
+
+<div class="contact-item">
+
+<strong data-i18n="workingHours">
+🕐 Yeroo Hojii
+</strong>
+
+<p data-i18n="hours">
+Wiixata - Jimaata
+</p>
+
+</div>
+
+</div>
+
+
+
+<div class="contact-form">
+
+<h3 data-i18n="sendMessage">
+Ergaa Nuuf Ergi
+</h3>
+
+<form onsubmit="sendMessage(event)">
+
+<div class="form-group">
+
+<label data-i18n="nameLabel">
+Maqaa
+</label>
+
+<input
+type="text"
+placeholder="Maqaa kee"
+required>
+
+</div>
+
+
+<div class="form-group">
+
+<label>Email</label>
+
+<input
+type="email"
+placeholder="example@gmail.com"
+required>
+
+</div>
+
+
+<div class="form-group">
+
+<label data-i18n="messageLabel">
+Ergaa
+</label>
+
+<textarea
+placeholder="Ergaa kee barreessi..."
+required></textarea>
+
+</div>
+
+
+<button
+class="btn"
+type="submit"
+data-i18n="send">
+Ergi
+</button>
+
+</form>
+
+
+<div
+class="message"
+id="contactMessage"
+data-i18n="messageSent">
+Ergaan kee milkaa'inaan ergameera!
+</div>
+
+</div>
+
+</div>
+
+</div>
+
+</section>
+
+
+
+<!-- =========================
+     REGISTRATION
+========================= -->
+
+<section class="section registration" id="registration">
+
+<div class="container">
+
+<div class="section-title">
+
+<h2 data-i18n="registrationTitle">
+GALMEE BARATTOOTAA
+</h2>
+
+<p data-i18n="registrationSubtitle">
+As keessatti galmaa'i
+</p>
+
+</div>
+
+
+<div class="form-box">
+
+<form onsubmit="registerStudent(event)">
+
+<div class="form-grid">
+
+
+<div class="form-group">
+
+<label data-i18n="fullName">
+Maqaa Guutuu *
+</label>
+
+<input
+type="text"
+id="studentName"
+required>
+
+</div>
+
+
+<div class="form-group">
+
+<label data-i18n="phoneLabel">
+Lakkoofsa Bilbila *
+</label>
+
+<input
+type="tel"
+id="studentPhone"
+placeholder="+251..."
+required>
+
+</div>
+
+
+<div class="form-group">
+
+<label>Email</label>
+
+<input
+type="email"
+id="studentEmail"
+placeholder="example@gmail.com">
+
+</div>
+
+
+<div class="form-group">
+
+<label data-i18n="genderLabel">
+Saala *
+</label>
+
+<select id="gender" required>
+
+<option value="" data-i18n="choose">
+Filadhu
+</option>
+
+<option value="male" data-i18n="male">
+Dhiira
+</option>
+
+<option value="female" data-i18n="female">
+Dubara
+</option>
+
+</select>
+
+</div>
+
+
+<div class="form-group">
+
+<label data-i18n="ageLabel">
+Umurii *
+</label>
+
+<input
+type="number"
+id="age"
+min="10"
+max="100"
+required>
+
+</div>
+
+
+<div class="form-group">
+
+<label data-i18n="educationLabel">
+Sadarkaa Barnootaa *
+</label>
+
+<select id="education" required>
+
+<option value="" data-i18n="choose">
+Filadhu
+</option>
+
+<option>High School</option>
+
+<option>College</option>
+
+<option>University</option>
+
+<option>Barsiisaa</option>
+
+<option data-i18n="other">
+Kan biraa
+</option>
+
+</select>
+
+</div>
+
+
+<div class="form-group full">
+
+<label data-i18n="addressLabel">
+Bakka Jireenyaa
+</label>
+
+<input
+type="text"
+id="address">
+
+</div>
+
+
+<div class="form-group full">
+
+<label data-i18n="expectationLabel">
+Maal irraa nu eegda?
+</label>
+
+<textarea id="expectation"></textarea>
+
+</div>
+
+
+<div class="form-group full">
+
+<button
+type="submit"
+class="btn"
+data-i18n="submitRegistration">
+
+Galmee Ergi
+
+</button>
+
+</div>
+
+</div>
+
+</form>
+
+
+<div
+class="message"
+id="registrationMessage">
+</div>
+
+</div>
+
+</div>
+
+</section>
+
+
+
+<!-- =========================
+     ADMIN
+========================= -->
+
+<section class="section admin-section" id="admin">
+
+<div class="container">
+
+<div class="section-title">
+
+<h2 data-i18n="adminTitle">
+ADMIN PAGE
+</h2>
+
+<p data-i18n="adminSubtitle">
+Admin Login
+</p>
+
+</div>
+
+
+<div class="admin-box">
+
+<form onsubmit="adminLogin(event)">
+
+<div class="form-group">
+
+<label>
+Username
+</label>
+
+<input
+type="text"
+id="adminUsername"
+required>
+
+</div>
+
+
+<div class="form-group">
+
+<label>
+Password
+</label>
+
+<input
+type="password"
+id="adminPassword"
+required>
+
+</div>
+
+
+<button
+type="submit"
+class="btn"
+data-i18n="login">
+Login
+</button>
+
+</form>
+
+
+<div
+class="message"
+id="adminMessage">
+</div>
+
+
+<div
+class="admin-dashboard"
+id="adminDashboard">
+
+<h3 data-i18n="adminWelcome">
+🎉 Baga Nagaan Dhuftan Admin!
+</h3>
+
+<br>
+
+<div class="dashboard-cards">
+
+<div class="dashboard-card">
+
+<h3>250+</h3>
+
+<p data-i18n="studentsCount">
+Barattoota
+</p>
+
+</div>
+
+
+<div class="dashboard-card">
+
+<h3>15+</h3>
+
+<p data-i18n="programCount">
+Sagantaa
+</p>
+
+</div>
+
+
+<div class="dashboard-card">
+
+<h3>8</h3>
+
+<p data-i18n="announcementCount">
+Beeksisa
+</p>
+
+</div>
+
+</div>
+
+<br>
+
+<button
+class="btn"
+onclick="adminLogout()"
+data-i18n="logout">
+Logout
+</button>
+
+</div>
+
+</div>
+
+</div>
+
+</section>
+
+
+
+<!-- =========================
+     FOOTER
+========================= -->
+
+<footer>
+
+<div class="container">
+
+<div class="footer-content">
+
+
+<div>
+
+<h3>
+Jem'aa Barattoota
+</h3>
+
+<p data-i18n="footerText">
+Jem'aa Barattoota Waliigalaa
+Masjida Tawbaa.
+</p>
+
+</div>
+
+
+<div>
+
+<h3 data-i18n="quickLinks">
+Quick Links
+</h3>
+
+<a href="#home" data-i18n="home">
+Home
+</a>
+
+<a href="#about" data-i18n="about">
+About
+</a>
+
+<a href="#hoggansa" data-i18n="leaders">
+Hoggansa
+</a>
+
+<a href="#registration" data-i18n="registration">
+Registration
+</a>
+
+</div>
+
+
+<div>
+
+<h3 data-i18n="contact">
+Contact
+</h3>
+
+<p>
+📍 Masjida Tawbaa
+</p>
+
+<p>
+📞 +251 9XX XXX XXX
+</p>
+
+<p>
+📧 info@tawbaa.com
+</p>
+
+</div>
+
+</div>
+
+
+<div class="footer-bottom">
+
+<p data-i18n="copyright">
+© 2026 Jem'aa Barattoota Waliigalaa Masjida Tawbaa. All Rights Reserved.
+</p>
+
+</div>
+
+</div>
+
+</footer>
+
+
+
+<script>
+
+/* =====================================================
+   TRANSLATIONS
+===================================================== */
+
+const translations = {
+
+om:{
+
+home:"HOME",
+about:"ABOUT",
+leaders:"HOGGANSA",
+students:"BARATTOOTA",
+programs:"SAGAANTAA",
+announcements:"BEEKSISA",
+gallery:"GALLERY",
+events:"EVENTS",
+contact:"CONTACT",
+registration:"REGISTRATION",
+admin:"ADMIN",
+
+welcome:"Baga Nagaan Dhuftan",
+
+organization:
+"Jem'aa Barattoota Waliigalaa Masjida Tawbaa",
+
+heroText:
+"Masjida Tawbaa keessatti barattoota walitti fiduun barnoota, tokkummaa, naamusa fi tajaajila hawaasaa cimsuuf waliin hojjenna.",
+
+learnMore:"Waa'ee Keenya",
+register:"Galmaa'i",
+
+aboutTitle:"WAA'EE KEENYA",
+aboutSubtitle:"Waa'ee Jem'aa Barattoota Waliigalaa",
+
+aboutHeading:
+"Jem'aa Barattoota Waliigalaa",
+
+aboutText1:
+"Jem'aa Barattoota Waliigalaa Masjida Tawbaa jechuun barattoota walitti fiduun barnoota, naamusa, tokkummaa fi hojii hawaasummaa cimsuuf kan hundaa'e dha.",
+
+aboutText2:
+"Kaayyoon keenya barattoota keessatti beekumsa, obbolummaa, itti gaafatamummaa fi tajaajila hawaasaa guddisuudha.",
+
+aboutText3:
+"Hawaasa keessatti dhaloota beekumsa, naamusa fi hojii gaarii qabu horachuuf tattaaffii goona.",
+
+leadersTitle:"HOGGANSA",
+leadersSubtitle:"Hoggantoota Jem'aa Keenya",
+
+chairman:"Chairman / Hogganaa",
+viceChairman:"Itti Aanaa Hogganaa",
+secretary:"Secretary / Barreessaa",
+
+studentsTitle:"BARATTOOTA",
+studentsSubtitle:"Odeeffannoo Barattoota Jem'aa",
+studentsCount:"Barattoota",
+programCount:"Sagantaa",
+leaderCount:"Hoggantoota",
+
+name:"Maqaa",
+education:"Sadarkaa",
+group:"Garee",
+
+programsTitle:"SAGAANTAA",
+programsSubtitle:"Sagantaalee Jem'aa",
+
+quran:"Barnoota Qur'aanaa",
+quranText:"Qur'aana Qulqulluu dubbisuu, hifzii fi hubannoo isaa cimsuu.",
+
+islamic:"Barnoota Islaamaa",
+islamicText:"Barnoota Aqiidaa, Fiqhii, Seenaa fi Akhlaaqaa.",
+
+community:"Hojii Hawaasummaa",
+communityText:"Hawaasa keessatti hojii tajaajilaa fi gargaarsaa.",
+
+seminar:"Seminaara",
+seminarText:"Barattootaaf leenjii fi seminaara adda addaa.",
+
+discussion:"Marii",
+discussionText:"Dhimmoota barattootaa fi hawaasaa irratti marii.",
+
+brotherhood:"Obbolummaa",
+brotherhoodText:"Jaalalaa fi obbolummaa barattoota gidduutti cimsuu.",
+
+announcementsTitle:"BEEKSISA",
+announcementsSubtitle:"Beeksisa Haaraa",
+
+announcement1:"Beeksisa Walga'ii Torbanii",
+announcement1Text:"Walga'iin Jem'aa torban kanaa Masjida Tawbaa keessatti ni gaggeeffama. Hirmaannaan keessan barbaachisaa dha.",
+
+announcement2:"Galmee Barattootaa",
+announcement2Text:"Barattoonni haaraan website kana irraa galmaa'uu ni dandeessu.",
+
+announcement3:"Hojii Hawaasummaa",
+announcement3Text:"Hojii tajaajila hawaasaa dhufuuf jiru irratti barattoonni hundi akka hirmaattan isin beeksifna.",
+
+galleryTitle:"SUURAA / GALLERY",
+gallerySubtitle:"Suuraalee Hojiiwwan Keenya",
+
+eventsTitle:"EVENTS",
+eventsSubtitle:"Sagantaalee fi Events Dhufan",
+
+event1:"Walga'ii Barattootaa",
+event1Text:"Walga'ii waliigalaa barattootaa Masjida Tawbaa keessatti.",
+
+event2:"Seminaara Barnootaa",
+event2Text:"Seminaara barattootaaf qophaa'e.",
+
+event3:"Hojii Hawaasummaa",
+event3Text:"Hojii tajaajila hawaasaa waliin ni gaggeessina.",
+
+contactTitle:"NU QUNNAMI",
+contactSubtitle:"Nu qunnami",
+contactInfo:"Odeeffannoo Qunnamtii",
+address:"📍 Teessoo",
+phone:"📞 Bilbila",
+workingHours:"🕐 Yeroo Hojii",
+hours:"Wiixata - Jimaata",
+sendMessage:"Ergaa Nuuf Ergi",
+messageLabel:"Ergaa",
+send:"Ergi",
+messageSent:"Ergaan kee milkaa'inaan ergameera!",
+
+registrationTitle:"GALMEE BARATTOOTAA",
+registrationSubtitle:"As keessatti galmaa'i",
+fullName:"Maqaa Guutuu *",
+phoneLabel:"Lakkoofsa Bilbila *",
+genderLabel:"Saala *",
+choose:"Filadhu",
+male:"Dhiira",
+female:"Dubara",
+ageLabel:"Umurii *",
+educationLabel:"Sadarkaa Barnootaa *",
+other:"Kan biraa",
+addressLabel:"Bakka Jireenyaa",
+expectationLabel:"Maal irraa nu eegda?",
+submitRegistration:"Galmee Ergi",
+
+adminTitle:"ADMIN PAGE",
+adminSubtitle:"Admin Login",
+login:"Login",
+adminWelcome:"🎉 Baga Nagaan Dhuftan Admin!",
+announcementCount:"Beeksisa",
+logout:"Logout",
+
+footerText:"Jem'aa Barattoota Waliigalaa Masjida Tawbaa.",
+quickLinks:"Quick Links",
+copyright:"© 2026 Jem'aa Barattoota Waliigalaa Masjida Tawbaa. All Rights Reserved."
+
+},
+
+
+am:{
+
+home:"መነሻ",
+about:"ስለ እኛ",
+leaders:"አመራር",
+students:"ተማሪዎች",
+programs:"መርሃ ግብሮች",
+announcements:"ማስታወቂያ",
+gallery:"ፎቶዎች",
+events:"ዝግጅቶች",
+contact:"ያግኙን",
+registration:"ምዝገባ",
+admin:"አስተዳዳሪ",
+
+welcome:"እንኳን ደህና መጡ",
+
+organization:
+"የመስጂደ ተውባ አጠቃላይ የተማሪዎች ማህበር",
+
+heroText:
+"በመስጂደ ተውባ ተማሪዎችን በማሰባሰብ ትምህርትን፣ አንድነትን፣ ሥነ ምግባርን እና ማህበራዊ አገልግሎትን ለማጠናከር አብረን እንሰራለን።",
+
+learnMore:"ስለ እኛ",
+register:"ይመዝገቡ",
+
+aboutTitle:"ስለ እኛ",
+aboutSubtitle:"ስለ ተማሪዎች ማህበር",
+
+aboutHeading:"የአጠቃላይ ተማሪዎች ማህበር",
+
+aboutText1:"የመስጂደ ተውባ አጠቃላይ የተማሪዎች ማህበር ተማሪዎችን በማሰባሰብ ትምህርትን፣ ሥነ ምግባርን፣ አንድነትን እና ማህበራዊ ስራን ለማጠናከር የተቋቋመ ነው።",
+
+aboutText2:"ዓላማችን በተማሪዎች ውስጥ እውቀትን፣ ወንድማማችነትን፣ ኃላፊነትን እና ማህበራዊ አገልግሎትን ማሳደግ ነው።",
+
+aboutText3:"እውቀትና መልካም ሥነ ምግባር ያለውን ትውልድ ለማፍራት እንሰራለን።",
+
+leadersTitle:"አመራር",
+leadersSubtitle:"የማህበሩ አመራሮች",
+chairman:"ሊቀመንበር",
+viceChairman:"ምክትል ሊቀመንበር",
+secretary:"ጸሐፊ",
+
+studentsTitle:"ተማሪዎች",
+studentsSubtitle:"የተማሪዎች መረጃ",
+studentsCount:"ተማሪዎች",
+programCount:"መርሃ ግብሮች",
+leaderCount:"አመራሮች",
+name:"ስም",
+education:"የትምህርት ደረጃ",
+group:"ቡድን",
+
+programsTitle:"መርሃ ግብሮች",
+programsSubtitle:"የማህበሩ መርሃ ግብሮች",
+quran:"የቁርአን ትምህርት",
+quranText:"ቁርአንን ማንበብ፣ ማስታወስ እና መረዳት።",
+islamic:"የእስልምና ትምህርት",
+islamicText:"አቂዳ፣ ፊቅህ፣ ታሪክ እና ስነምግባር።",
+community:"ማህበራዊ ስራ",
+communityText:"ለማህበረሰቡ አገልግሎት እና እርዳታ።",
+seminar:"ሴሚናር",
+seminarText:"ለተማሪዎች የተለያዩ ስልጠናዎች።",
+discussion:"ውይይት",
+discussionText:"በተማሪዎችና በማህበረሰቡ ጉዳዮች ላይ ውይይት።",
+brotherhood:"ወንድማማችነት",
+brotherhoodText:"በተማሪዎች መካከል ፍቅርና አንድነትን ማጠናከር።",
+
+announcementsTitle:"ማስታወቂያ",
+announcementsSubtitle:"አዲስ ማስታወቂያዎች",
+announcement1:"የሳምንታዊ ስብሰባ ማስታወቂያ",
+announcement1Text:"የማህበሩ ሳምንታዊ ስብሰባ በመስጂደ ተውባ ይካሄዳል።",
+announcement2:"የተማሪዎች ምዝገባ",
+announcement2Text:"አዲስ ተማሪዎች በዚህ ድረ-ገጽ መመዝገብ ይችላሉ።",
+announcement3:"ማህበራዊ ስራ",
+announcement3Text:"በሚመጣው የማህበራዊ ስራ ላይ ሁሉም ተማሪዎች እንዲሳተፉ እናሳውቃለን።",
+
+galleryTitle:"ፎቶ ጋለሪ",
+gallerySubtitle:"የስራዎቻችን ፎቶዎች",
+
+eventsTitle:"ዝግጅቶች",
+eventsSubtitle:"መጪ ዝግጅቶች",
+event1:"የተማሪዎች ስብሰባ",
+event1Text:"አጠቃላይ የተማሪዎች ስብሰባ።",
+event2:"የትምህርት ሴሚናር",
+event2Text:"ለተማሪዎች የተዘጋጀ ሴሚናር።",
+event3:"ማህበራዊ ስራ",
+event3Text:"የማህበራዊ አገልግሎት ስራ።",
+
+contactTitle:"ያግኙን",
+contactSubtitle:"እኛን ያግኙ",
+contactInfo:"የመገናኛ መረጃ",
+address:"📍 አድራሻ",
+phone:"📞 ስልክ",
+workingHours:"🕐 የስራ ሰዓት",
+hours:"ሰኞ - ዓርብ",
+sendMessage:"መልዕክት ይላኩ",
+messageLabel:"መልዕክት",
+send:"ላክ",
+messageSent:"መልዕክትዎ በተሳካ ሁኔታ ተልኳል!",
+
+registrationTitle:"የተማሪዎች ምዝገባ",
+registrationSubtitle:"እዚህ ይመዝገቡ",
+fullName:"ሙሉ ስም *",
+phoneLabel:"ስልክ ቁጥር *",
+genderLabel:"ጾታ *",
+choose:"ይምረጡ",
+male:"ወንድ",
+female:"ሴት",
+ageLabel:"ዕድሜ *",
+educationLabel:"የትምህርት ደረጃ *",
+other:"ሌላ",
+addressLabel:"የመኖሪያ ቦታ",
+expectationLabel:"ከእኛ ምን ይጠብቃሉ?",
+submitRegistration:"ምዝገባ ላክ",
+
+adminTitle:"የአስተዳዳሪ ገጽ",
+adminSubtitle:"የአስተዳዳሪ መግቢያ",
+login:"ግባ",
+adminWelcome:"🎉 እንኳን ደህና መጡ!",
+announcementCount:"ማስታወቂያ",
+logout:"ውጣ",
+
+footerText:"የመስጂደ ተውባ አጠቃላይ የተማሪዎች ማህበር።",
+quickLinks:"ፈጣን አገናኞች",
+copyright:"© 2026 የመስጂደ ተውባ አጠቃላይ የተማሪዎች ማህበር።"
+
+},
+
+
+ar:{
+
+home:"الرئيسية",
+about:"من نحن",
+leaders:"الإدارة",
+students:"الطلاب",
+programs:"البرامج",
+announcements:"الإعلانات",
+gallery:"معرض الصور",
+events:"الفعاليات",
+contact:"اتصل بنا",
+registration:"التسجيل",
+admin:"الإدارة",
+
+welcome:"مرحباً بكم",
+organization:"جمعية الطلاب العامة في مسجد التوبة",
+
+heroText:"نعمل معاً في مسجد التوبة لجمع الطلاب وتعزيز التعليم والوحدة والأخلاق وخدمة المجتمع.",
+
+learnMore:"اعرف المزيد",
+register:"سجل الآن",
+
+aboutTitle:"من نحن",
+aboutSubtitle:"عن جمعية الطلاب العامة",
+aboutHeading:"جمعية الطلاب العامة",
+aboutText1:"جمعية الطلاب العامة في مسجد التوبة تجمع الطلاب لتعزيز التعليم والأخلاق والوحدة والعمل الاجتماعي.",
+aboutText2:"هدفنا تنمية المعرفة والأخوة والمسؤولية وخدمة المجتمع بين الطلاب.",
+aboutText3:"نعمل من أجل جيل يتمتع بالمعرفة والأخلاق الحميدة.",
+
+leadersTitle:"الإدارة",
+leadersSubtitle:"قيادة الجمعية",
+chairman:"الرئيس",
+viceChairman:"نائب الرئيس",
+secretary:"السكرتير",
+
+studentsTitle:"الطلاب",
+studentsSubtitle:"معلومات الطلاب",
+studentsCount:"الطلاب",
+programCount:"البرامج",
+leaderCount:"الإدارة",
+name:"الاسم",
+education:"المستوى التعليمي",
+group:"المجموعة",
+
+programsTitle:"البرامج",
+programsSubtitle:"برامج الجمعية",
+quran:"تعليم القرآن",
+quranText:"قراءة القرآن وحفظه وفهمه.",
+islamic:"التعليم الإسلامي",
+islamicText:"العقيدة والفقه والتاريخ والأخلاق.",
+community:"خدمة المجتمع",
+communityText:"خدمة المجتمع والمساعدة.",
+seminar:"الندوات",
+seminarText:"ندوات ودورات تدريبية للطلاب.",
+discussion:"النقاش",
+discussionText:"مناقشة قضايا الطلاب والمجتمع.",
+brotherhood:"الأخوة",
+brotherhoodText:"تعزيز المحبة والأخوة بين الطلاب.",
+
+announcementsTitle:"الإعلانات",
+announcementsSubtitle:"آخر الإعلانات",
+announcement1:"إعلان الاجتماع الأسبوعي",
+announcement1Text:"سيُعقد الاجتماع الأسبوعي للجمعية في مسجد التوبة.",
+announcement2:"تسجيل الطلاب",
+announcement2Text:"يمكن للطلاب الجدد التسجيل من خلال هذا الموقع.",
+announcement3:"العمل الاجتماعي",
+announcement3Text:"ندعو جميع الطلاب للمشاركة في العمل الاجتماعي القادم.",
+
+galleryTitle:"معرض الصور",
+gallerySubtitle:"صور أنشطتنا",
+
+eventsTitle:"الفعاليات",
+eventsSubtitle:"الفعاليات القادمة",
+event1:"اجتماع الطلاب",
+event1Text:"الاجتماع العام للطلاب في مسجد التوبة.",
+event2:"ندوة تعليمية",
+event2Text:"ندوة مخصصة للطلاب.",
+event3:"خدمة المجتمع",
+event3Text:"نشاط لخدمة المجتمع.",
+
+contactTitle:"اتصل بنا",
+contactSubtitle:"تواصل معنا",
+contactInfo:"معلومات الاتصال",
+address:"📍 العنوان",
+phone:"📞 الهاتف",
+workingHours:"🕐 ساعات العمل",
+hours:"الاثنين - الجمعة",
+sendMessage:"أرسل لنا رسالة",
+messageLabel:"الرسالة",
+send:"إرسال",
+messageSent:"تم إرسال رسالتك بنجاح!",
+
+registrationTitle:"تسجيل الطلاب",
+registrationSubtitle:"سجل هنا",
+fullName:"الاسم الكامل *",
+phoneLabel:"رقم الهاتف *",
+genderLabel:"الجنس *",
+choose:"اختر",
+male:"ذكر",
+female:"أنثى",
+ageLabel:"العمر *",
+educationLabel:"المستوى التعليمي *",
+other:"أخرى",
+addressLabel:"مكان السكن",
+expectationLabel:"ماذا تتوقع منا؟",
+submitRegistration:"إرسال التسجيل",
+
+adminTitle:"صفحة الإدارة",
+adminSubtitle:"تسجيل دخول الإدارة",
+login:"دخول",
+adminWelcome:"🎉 مرحباً بك أيها المدير!",
+announcementCount:"الإعلانات",
+logout:"تسجيل الخروج",
+
+footerText:"جمعية الطلاب العامة في مسجد التوبة.",
+quickLinks:"روابط سريعة",
+copyright:"© 2026 جمعية الطلاب العامة في مسجد التوبة. جميع الحقوق محفوظة."
+
+},
+
+
+en:{
+
+home:"HOME",
+about:"ABOUT",
+leaders:"LEADERSHIP",
+students:"STUDENTS",
+programs:"PROGRAMS",
+announcements:"ANNOUNCEMENTS",
+gallery:"GALLERY",
+events:"EVENTS",
+contact:"CONTACT",
+registration:"REGISTRATION",
+admin:"ADMIN",
+
+welcome:"WELCOME",
+organization:"General Students' Association of Masjida Tawbaa",
+
+heroText:"At Masjida Tawbaa, we bring students together to strengthen education, unity, good character and community service.",
+
+learnMore:"LEARN MORE",
+register:"REGISTER",
+
+aboutTitle:"ABOUT US",
+aboutSubtitle:"About the General Students' Association",
+aboutHeading:"General Students' Association",
+aboutText1:"The General Students' Association of Masjida Tawbaa brings students together to strengthen education, character, unity and community work.",
+aboutText2:"Our goal is to develop knowledge, brotherhood, responsibility and community service among students.",
+aboutText3:"We work to build a generation with knowledge and good character.",
+
+leadersTitle:"LEADERSHIP",
+leadersSubtitle:"Our Leadership",
+chairman:"Chairman",
+viceChairman:"Vice Chairman",
+secretary:"Secretary",
+
+studentsTitle:"STUDENTS",
+studentsSubtitle:"Student Information",
+studentsCount:"Students",
+programCount:"Programs",
+leaderCount:"Leaders",
+name:"Name",
+education:"Education Level",
+group:"Group",
+
+programsTitle:"PROGRAMS",
+programsSubtitle:"Our Programs",
+quran:"Quran Education",
+quranText:"Reading, memorizing and understanding the Holy Quran.",
+islamic:"Islamic Education",
+islamicText:"Aqeedah, Fiqh, history and Islamic character.",
+community:"Community Service",
+communityText:"Community service and support activities.",
+seminar:"Seminars",
+seminarText:"Training and educational seminars for students.",
+discussion:"Discussion",
+discussionText:"Discussions about student and community issues.",
+brotherhood:"Brotherhood",
+brotherhoodText:"Strengthening love and brotherhood among students.",
+
+announcementsTitle:"ANNOUNCEMENTS",
+announcementsSubtitle:"Latest Announcements",
+announcement1:"Weekly Meeting Announcement",
+announcement1Text:"The weekly association meeting will be held at Masjida Tawbaa.",
+announcement2:"Student Registration",
+announcement2Text:"New students can register through this website.",
+announcement3:"Community Service",
+announcement3Text:"All students are invited to participate in the upcoming community service activity.",
+
+galleryTitle:"PHOTO GALLERY",
+gallerySubtitle:"Photos of Our Activities",
+
+eventsTitle:"EVENTS",
+eventsSubtitle:"Upcoming Events",
+event1:"Student Meeting",
+event1Text:"General student meeting at Masjida Tawbaa.",
+event2:"Educational Seminar",
+event2Text:"A seminar prepared for students.",
+event3:"Community Service",
+event3Text:"Community service activity.",
+
+contactTitle:"CONTACT US",
+contactSubtitle:"Get in Touch",
+contactInfo:"Contact Information",
+address:"📍 Address",
+phone:"📞 Phone",
+workingHours:"🕐 Working Hours",
+hours:"Monday - Friday",
+sendMessage:"Send Us a Message",
+messageLabel:"Message",
+send:"SEND",
+messageSent:"Your message has been sent successfully!",
+
+registrationTitle:"STUDENT REGISTRATION",
+registrationSubtitle:"Register Here",
+fullName:"Full Name *",
+phoneLabel:"Phone Number *",
+genderLabel:"Gender *",
+choose:"Choose",
+male:"Male",
+female:"Female",
+ageLabel:"Age *",
+educationLabel:"Education Level *",
+other:"Other",
+addressLabel:"Address",
+expectationLabel:"What do you expect from us?",
+submitRegistration:"SUBMIT REGISTRATION",
+
+adminTitle:"ADMIN PAGE",
+adminSubtitle:"Admin Login",
+login:"LOGIN",
+adminWelcome:"🎉 Welcome Admin!",
+announcementCount:"Announcements",
+logout:"LOGOUT",
+
+footerText:"General Students' Association of Masjida Tawbaa.",
+quickLinks:"Quick Links",
+copyright:"© 2026 General Students' Association of Masjida Tawbaa. All Rights Reserved."
+
+},
+
+
+tr:{
+
+home:"ANA SAYFA",
+about:"HAKKIMIZDA",
+leaders:"YÖNETİM",
+students:"ÖĞRENCİLER",
+programs:"PROGRAMLAR",
+announcements:"DUYURULAR",
+gallery:"GALERİ",
+events:"ETKİNLİKLER",
+contact:"İLETİŞİM",
+registration:"KAYIT",
+admin:"YÖNETİCİ",
+
+welcome:"HOŞ GELDİNİZ",
+organization:"Mescid-i Tevbe Genel Öğrenciler Birliği",
+
+heroText:"Mescid-i Tevbe'de öğrencileri bir araya getirerek eğitimi, birliği, güzel ahlakı ve toplum hizmetini güçlendirmek için birlikte çalışıyoruz.",
+
+learnMore:"DAHA FAZLA BİLGİ",
+register:"KAYIT OL",
+
+aboutTitle:"HAKKIMIZDA",
+aboutSubtitle:"Genel Öğrenciler Birliği Hakkında",
+aboutHeading:"Genel Öğrenciler Birliği",
+aboutText1:"Mescid-i Tevbe Genel Öğrenciler Birliği; eğitim, ahlak, birlik ve sosyal çalışmaları güçlendirmek için öğrencileri bir araya getirir.",
+aboutText2:"Amacımız öğrenciler arasında bilgi, kardeşlik, sorumluluk ve toplum hizmetini geliştirmektir.",
+aboutText3:"Bilgili ve güzel ahlaklı bir nesil yetiştirmek için çalışıyoruz.",
+
+leadersTitle:"YÖNETİM",
+leadersSubtitle:"Dernek Yönetimi",
+chairman:"Başkan",
+viceChairman:"Başkan Yardımcısı",
+secretary:"Sekreter",
+
+studentsTitle:"ÖĞRENCİLER",
+studentsSubtitle:"Öğrenci Bilgileri",
+studentsCount:"Öğrenciler",
+programCount:"Programlar",
+leaderCount:"Yöneticiler",
+name:"İsim",
+education:"Eğitim Seviyesi",
+group:"Grup",
+
+programsTitle:"PROGRAMLAR",
+programsSubtitle:"Programlarımız",
+quran:"Kur'an Eğitimi",
+quranText:"Kur'an-ı Kerim'i okuma, ezberleme ve anlama.",
+islamic:"İslami Eğitim",
+islamicText:"Akaid, fıkıh, tarih ve ahlak eğitimi.",
+community:"Toplum Hizmeti",
+communityText:"Topluma hizmet ve yardım faaliyetleri.",
+seminar:"Seminerler",
+seminarText:"Öğrenciler için eğitim ve seminerler.",
+discussion:"Tartışma",
+discussionText:"Öğrenci ve toplum konuları hakkında görüşmeler.",
+brotherhood:"Kardeşlik",
+brotherhoodText:"Öğrenciler arasında sevgi ve kardeşliği güçlendirmek.",
+
+announcementsTitle:"DUYURULAR",
+announcementsSubtitle:"Son Duyurular",
+announcement1:"Haftalık Toplantı Duyurusu",
+announcement1Text:"Haftalık dernek toplantısı Mescid-i Tevbe'de yapılacaktır.",
+announcement2:"Öğrenci Kaydı",
+announcement2Text:"Yeni öğrenciler bu web sitesi üzerinden kayıt olabilir.",
+announcement3:"Toplum Hizmeti",
+announcement3Text:"Tüm öğrencileri yaklaşan toplum hizmetine katılmaya davet ediyoruz.",
+
+galleryTitle:"FOTOĞRAF GALERİSİ",
+gallerySubtitle:"Faaliyetlerimizden Fotoğraflar",
+
+eventsTitle:"ETKİNLİKLER",
+eventsSubtitle:"Yaklaşan Etkinlikler",
+event1:"Öğrenci Toplantısı",
+event1Text:"Mescid-i Tevbe'de genel öğrenci toplantısı.",
+event2:"Eğitim Semineri",
+event2Text:"Öğrenciler için hazırlanan seminer.",
+event3:"Toplum Hizmeti",
+event3Text:"Toplum hizmeti etkinliği.",
+
+contactTitle:"BİZE ULAŞIN",
+contactSubtitle:"İletişime Geçin",
+contactInfo:"İletişim Bilgileri",
+address:"📍 Adres",
+phone:"📞 Telefon",
+workingHours:"🕐 Çalışma Saatleri",
+hours:"Pazartesi - Cuma",
+sendMessage:"Bize Mesaj Gönder",
+messageLabel:"Mesaj",
+send:"GÖNDER",
+messageSent:"Mesajınız başarıyla gönderildi!",
+
+registrationTitle:"ÖĞRENCİ KAYDI",
+registrationSubtitle:"Buradan Kayıt Olun",
+fullName:"Ad Soyad *",
+phoneLabel:"Telefon Numarası *",
+genderLabel:"Cinsiyet *",
+choose:"Seçiniz",
+male:"Erkek",
+female:"Kadın",
+ageLabel:"Yaş *",
+educationLabel:"Eğitim Seviyesi *",
+other:"Diğer",
+addressLabel:"Adres",
+expectationLabel:"Bizden beklentiniz nedir?",
+submitRegistration:"KAYDI GÖNDER",
+
+adminTitle:"YÖNETİCİ SAYFASI",
+adminSubtitle:"Yönetici Girişi",
+login:"GİRİŞ",
+adminWelcome:"🎉 Hoş Geldiniz Yönetici!",
+announcementCount:"Duyurular",
+logout:"ÇIKIŞ",
+
+footerText:"Mescid-i Tevbe Genel Öğrenciler Birliği.",
+quickLinks:"Hızlı Bağlantılar",
+copyright:"© 2026 Mescid-i Tevbe Genel Öğrenciler Birliği. Tüm Hakları Saklıdır."
+
+}
+
+};
+
+
+
+/* =====================================================
+   LANGUAGE FUNCTION
+===================================================== */
+
+function changeLanguage(language){
+
+const lang=translations[language];
+
+if(!lang)return;
+
+document
+.querySelectorAll("[data-i18n]")
+.forEach(element=>{
+
+const key=element.getAttribute("data-i18n");
+
+if(lang[key]){
+element.textContent=lang[key];
+}
+
+});
+
+
+if(language==="ar"){
+
+document.documentElement.dir="rtl";
+document.documentElement.lang="ar";
+
+}else{
+
+document.documentElement.dir="ltr";
+document.documentElement.lang=language;
+
+}
+
+
+localStorage.setItem(
+"selectedLanguage",
+language
+);
+
+}
+
+
+
+/* =====================================================
+   MOBILE MENU
+===================================================== */
+
+function toggleMenu(){
+
+document
+.getElementById("navMenu")
+.classList.toggle("active");
+
+}
+
+
+document
+.querySelectorAll("nav a")
+.forEach(link=>{
+
+link.addEventListener("click",()=>{
+
+document
+.getElementById("navMenu")
+.classList.remove("active");
+
+});
+
+});
+
+
+
+/* =====================================================
+   CONTACT
+===================================================== */
+
+function sendMessage(event){
+
+event.preventDefault();
+
+const message=
+document.getElementById("contactMessage");
+
+message.style.display="block";
+
+event.target.reset();
+
+setTimeout(()=>{
+
+message.style.display="none";
+
+},4000);
+
+}
+
+
+
+/* =====================================================
+   REGISTRATION
+===================================================== */
+
+function registerStudent(event){
+
+event.preventDefault();
+
+const name=
+document.getElementById("studentName").value;
+
+const phone=
+document.getElementById("studentPhone").value;
+
+const gender=
+document.getElementById("gender").value;
+
+const education=
+document.getElementById("education").value;
+
+
+if(!name || !phone || !gender || !education){
+
+alert("Please complete all required fields.");
+
+return;
+
+}
+
+
+const message=
+document.getElementById("registrationMessage");
+
+const language=
+localStorage.getItem("selectedLanguage")||"om";
+
+
+if(language==="om"){
+
+message.textContent=
+"Galatoomi "+name+"! Galmeen kee milkaa'inaan fudhatameera.";
+
+}
+
+else if(language==="am"){
+
+message.textContent=
+"እናመሰግናለን "+name+"! ምዝገባዎ በተሳካ ሁኔታ ተቀባ።";
+
+}
+
+else if(language==="ar"){
+
+message.textContent=
+"شكراً "+name+"! تم استلام تسجيلك بنجاح.";
+
+}
+
+else if(language==="tr"){
+
+message.textContent=
+"Teşekkürler "+name+"! Kaydınız başarıyla alındı.";
+
+}
+
+else{
+
+message.textContent=
+"Thank you "+name+"! Your registration was received successfully.";
+
+}
+
+
+message.style.display="block";
+
+event.target.reset();
+
+
+setTimeout(()=>{
+
+message.style.display="none";
+
+},5000);
+
+}
+
+
+
+/* =====================================================
+   ADMIN LOGIN
+===================================================== */
+
+function adminLogin(event){
+
+event.preventDefault();
+
+const username=
+document.getElementById("adminUsername").value;
+
+const password=
+document.getElementById("adminPassword").value;
+
+const message=
+document.getElementById("adminMessage");
+
+
+/*
+ DEMO LOGIN
+
+ Username: admin
+ Password: admin123
+
+ NOTE:
+ This is only frontend demo.
+ Real authentication requires backend.
+*/
+
+
+if(username==="admin" && password==="admin123"){
+
+message.textContent="Login successful.";
+
+message.style.display="block";
+
+document
+.getElementById("adminDashboard")
+.style.display="block";
+
+}else{
+
+message.textContent=
+"Incorrect username or password.";
+
+message.style.display="block";
+
+}
+
+}
+
+
+
+/* =====================================================
+   ADMIN LOGOUT
+===================================================== */
+
+function adminLogout(){
+
+document
+.getElementById("adminDashboard")
+.style.display="none";
+
+document
+.getElementById("adminMessage")
+.textContent="";
+
+document
+.getElementById("adminUsername")
+.value="";
+
+document
+.getElementById("adminPassword")
+.value="";
+
+}
+
+
+
+/* =====================================================
+   LOAD LANGUAGE
+===================================================== */
+
+document.addEventListener(
+"DOMContentLoaded",
+()=>{
+
+const saved=
+localStorage.getItem("selectedLanguage")||"om";
+
+const selector=
+document.getElementById("languageSelect");
+
+selector.value=saved;
+
+changeLanguage(saved);
+
+});
+
+</script>
+
+</body>
+                                          </html>
